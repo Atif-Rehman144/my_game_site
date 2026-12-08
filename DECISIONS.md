@@ -67,3 +67,9 @@ Each entry: what was decided, and why. The game's name is deliberately not writt
 - **Sharing:** on touch devices it uses the native share sheet; elsewhere it copies to the clipboard and shows "Copied", with an old-style copy fallback and, as a last resort, a selectable text box.
 - **Sheets are native `<dialog>` elements.** They trap focus, close on Escape or a tap outside, and return focus to the button that opened them. The how-to sheet opens automatically on a first visit only.
 - **The rewarded "extra clue" placeholder** is `src/components/RewardedClueSlot.tsx`. It sits above the guess box in the dish round and renders nothing.
+
+## Publishing on GitHub Pages (2026-12-08)
+- **Host:** GitHub Pages, via a GitHub Actions workflow (`.github/workflows/deploy.yml`), because the code already lives in a GitHub repository. Each push to `main` runs the unit tests and the build (which includes the content check) before publishing, so broken content never goes live. The slower browser tests stay local.
+- **Sub-folder:** Pages serves the site at `/my_game_site/`, not at the root. Rather than a second setting, the build reads the folder from `siteUrl` in `site.ts`, so the address and the folder can't drift apart. Moving to a custom domain means changing that one line. The dev server stays at `/`, so the `?day=N` tests are unchanged, while `vite preview` uses the folder so the production test checks exactly what Pages serves.
+- **Manifest paths are relative** (`icon-192.png`, `start_url: "./"`), so they work in any folder.
+- **Node 22 on GitHub's servers**, the oldest version the README supports, so the published build proves that minimum works.

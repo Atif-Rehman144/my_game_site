@@ -54,11 +54,15 @@ That single line renames the game everywhere: the header, the browser tab, the s
 text, the home-screen app name and the link-preview image. You can change the
 `tagline` (the one-line description in link previews) the same way.
 
-Once the game has a real web address, set it here too:
+The game's web address is set here too:
 
 ```ts
   siteUrl: "https://www.example.com",
 ```
+
+Right now it's the GitHub Pages address. If you ever move the game (a new repository
+name, or your own domain), change this line to the new address, or the page will load
+blank there.
 
 Saved progress and stats don't depend on the name, so renaming never wipes players'
 streaks.
@@ -232,6 +236,8 @@ npm run check-content
 npm run build
 ```
 
-If both succeed, publish the way the site was set up (see "Deploying" in
-[README.md](README.md)). With Vercel or Cloudflare Pages connected to the repository, saving
-your changes to the repository publishes them automatically.
+If both succeed, send your changes to GitHub (commit and push). That publishes them
+automatically: GitHub runs the same checks, and if they pass, the live game updates
+within a couple of minutes. You can watch it on the repository's **Actions** tab. A red ✗
+there means a check failed and the live game was left unchanged; open it to see the
+message. (Other ways to publish are under "Deploying" in [README.md](README.md).)

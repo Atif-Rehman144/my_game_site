@@ -1,4 +1,5 @@
 import { defineConfig } from "@playwright/test";
+import { sitePath } from "./build/brandPlugin.ts";
 
 // End-to-end tests play the game in a real browser. The gameplay tests run
 // against the development server, because the ?day=N preview only works
@@ -8,7 +9,8 @@ const viewports = {
   desktop: { width: 1280, height: 800 },
 };
 const DEV = "http://localhost:5199";
-const PROD = "http://localhost:4199";
+// The production build lives in siteUrl's folder, e.g. /my_game_site/.
+const PROD = `http://localhost:4199${sitePath()}`;
 const gameplay = { testMatch: "game.spec.ts" };
 
 export default defineConfig({

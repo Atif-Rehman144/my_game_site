@@ -64,6 +64,13 @@ change which dish past and current days show. Add new ones at the end.
 The game is a fully static site with no server or database. Every build writes a
 ready-to-upload `dist/` folder.
 
+**GitHub Pages (set up):** `.github/workflows/deploy.yml` runs the unit tests and the
+build on every push to `main`, then publishes `dist/`. One-time setup in the repository on
+GitHub: **Settings → Pages → Build and deployment → Source: GitHub Actions**. Pages needs a
+public repository on a free GitHub plan. The site's folder (`/my_game_site/`) comes from
+`siteUrl` in `src/config/site.ts`, so if the repository is renamed or a custom domain is
+added, update `siteUrl` to match.
+
 **Vercel:** import the repository. Vercel detects Vite and uses `npm run build`, with
 `dist` as the output folder. No settings to change.
 
@@ -71,8 +78,9 @@ ready-to-upload `dist/` folder.
 `npm run build`, output directory `dist`, and environment variable `NODE_VERSION` set to
 `22` or newer.
 
-Before launch, set `siteUrl` in `src/config/site.ts` to the real address, so share text
-and link previews point to it. If the content check fails, the build stops and nothing is
+`siteUrl` in `src/config/site.ts` must be the real address, so share text and link
+previews point to it. For Vercel or Cloudflare Pages, where the site sits at the root of
+its domain, give it an address without a folder (e.g. `https://your-game.vercel.app`). If the content check fails, the build stops and nothing is
 published, so a mistake in the data can't break the live game.
 
 ## How it's put together

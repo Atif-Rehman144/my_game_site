@@ -173,15 +173,16 @@ export function manifestJson(): string {
       name: site.name,
       short_name: site.name,
       description: site.tagline,
-      start_url: "/",
+      // Paths are relative to the manifest, so they work in any folder.
+      start_url: "./",
       display: "standalone",
       background_color: colors.paper.light,
       theme_color: colors.paper.light,
       icons: [
-        { src: "/icon-192.png", sizes: "192x192", type: "image/png" },
-        { src: "/icon-512.png", sizes: "512x512", type: "image/png" },
-        { src: "/icon-maskable-512.png", sizes: "512x512", type: "image/png", purpose: "maskable" },
-        { src: "/favicon.svg", sizes: "any", type: "image/svg+xml" },
+        { src: "icon-192.png", sizes: "192x192", type: "image/png" },
+        { src: "icon-512.png", sizes: "512x512", type: "image/png" },
+        { src: "icon-maskable-512.png", sizes: "512x512", type: "image/png", purpose: "maskable" },
+        { src: "favicon.svg", sizes: "any", type: "image/svg+xml" },
       ],
     },
     null,
@@ -194,8 +195,14 @@ export function manifestJson(): string {
 const escapeHtml = (s: string) =>
   s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
-export function htmlValues(): Record<string, string> {
+/** The folder part of siteUrl, with slashes at both ends: "/" or "/my_game_site/". */
+export function sitePath(): string {
+  return new URL(site.siteUrl).pathname.replace(/\/*$/, "/");
+}
+
+export function htmlValues(base = "/"): Record<string, string> {
   return {
+    base: escapeHtml(base),
     name: escapeHtml(site.name),
     title: escapeHtml(fill(copy.meta.pageTitle, { name: site.name })),
     description: escapeHtml(site.tagline),
@@ -220,11 +227,13 @@ export function brandPlugin(): Plugin {
     "manifest.webmanifest": { type: "application/manifest+json", make: () => manifestJson() },
   };
   let isBuild = false;
+  let base = "/";
 
   return {
     name: "game-brand-and-content-check",
     configResolved(config) {
       isBuild = config.command === "build";
+      base = config.base;
     },
     buildStart() {
       const errors = checkContentFiles();
@@ -234,7 +243,7 @@ export function brandPlugin(): Plugin {
       }
     },
     transformIndexHtml(html) {
-      const values = htmlValues();
+      const values = htmlValues(base);
       return html.replace(/\{\{(\w+)\}\}/g, (m, key: string) => values[key] ?? m);
     },
     configureServer(server: ViteDevServer) {

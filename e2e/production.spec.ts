@@ -11,7 +11,8 @@ test("the production build loads cleanly, ignores ?day= and serves its brand fil
   });
   page.on("pageerror", (e) => problems.push(e.message));
 
-  await page.goto("/?day=9");
+  // Paths are relative (no leading slash) so they resolve inside the site's folder.
+  await page.goto("./?day=9");
   await expect(page).toHaveTitle(copy.meta.pageTitle.replace("{name}", site.name));
   const today = puzzleNumberFor(new Date(), site.launchDate);
   await expect(page.getByLabel(copy.header.puzzleLabel.replace("{number}", String(today)))).toBeVisible();
@@ -19,12 +20,19 @@ test("the production build loads cleanly, ignores ?day= and serves its brand fil
   await page.getByRole("button", { name: copy.howTo.start }).click();
   await expect(page.getByRole("combobox", { name: copy.dishRound.inputLabel })).toBeVisible();
 
-  for (const path of ["/manifest.webmanifest", "/og-image.png", "/favicon.svg", "/icon-192.png", "/apple-touch-icon.png"]) {
+  for (const path of ["manifest.webmanifest", "og-image.png", "favicon.svg", "icon-192.png", "apple-touch-icon.png"]) {
     const res = await request.get(path);
     expect(res.status(), path).toBe(200);
   }
-  const manifest = await (await request.get("/manifest.webmanifest")).json();
+  // Every file the page itself links to (icons, manifest) must load too.
+  for (const href of await page.locator("link[href]").evaluateAll((els) => els.map((e) => (e as HTMLLinkElement).href))) {
+    if (href.startsWith("http://localhost")) expect((await request.get(href)).status(), href).toBe(200);
+  }
+  const manifest = await (await request.get("manifest.webmanifest")).json();
   expect(manifest.name).toBe(site.name);
+  for (const icon of manifest.icons) {
+    expect((await request.get(icon.src)).status(), icon.src).toBe(200);
+  }
   expect(await page.locator('meta[property="og:image"]').getAttribute("content")).toBe(`${site.siteUrl}/og-image.png`);
   expect(problems).toEqual([]);
 });

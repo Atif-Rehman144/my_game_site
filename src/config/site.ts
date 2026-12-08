@@ -15,8 +15,12 @@ export const site = {
   /** One short line under the name: used in link previews and search results. */
   tagline: "Guess today's dish from the recipe, then guess what it costs to order.",
 
-  /** The address where the game will live (no slash at the end). Used in share text and link previews. */
-  siteUrl: "https://tadka.example.com",
+  /**
+   * The address where the game lives (no slash at the end). Used in share
+   * text and link previews. If the address has a folder after the domain
+   * (like GitHub Pages' "/my_game_site"), the build places the game in it.
+   */
+  siteUrl: "https://atif-rehman144.github.io/my_game_site",
 
   /**
    * Day 1 of the game, as YYYY-MM-DD. Puzzle #1 is played on this date,
