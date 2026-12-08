@@ -1240,8 +1240,8 @@
     "diet": "non-veg"
   },
   {
-    "id": "pork-vindaloo",
-    "name": "Pork Vindaloo",
+    "id": "chicken-vindaloo",
+    "name": "Chicken Vindaloo",
     "aliases": ["Vindaloo", "Vindalho"],
     "course": "main course",
     "region": "West Indian",
@@ -1584,9 +1584,9 @@
     "diet": "non-veg"
   },
   {
-    "id": "pork-with-bamboo-shoot",
-    "name": "Pork with Bamboo Shoot",
-    "aliases": ["Pork Bamboo Shoot", "Naga Pork"],
+    "id": "chicken-with-bamboo-shoot",
+    "name": "Chicken with Bamboo Shoot",
+    "aliases": ["Bamboo Shoot Chicken", "Naga Chicken"],
     "course": "main course",
     "region": "Northeast Indian",
     "diet": "non-veg"
@@ -1768,9 +1768,9 @@
     "diet": "veg"
   },
   {
-    "id": "pepperoni-pizza",
-    "name": "Pepperoni Pizza",
-    "aliases": [],
+    "id": "chicken-pepperoni-pizza",
+    "name": "Chicken Pepperoni Pizza",
+    "aliases": ["Pepperoni Pizza"],
     "course": "main course",
     "region": "Italian",
     "diet": "non-veg"
@@ -2162,7 +2162,7 @@
   {
     "id": "ramen",
     "name": "Ramen",
-    "aliases": ["Chicken Ramen", "Tonkotsu Ramen"],
+    "aliases": ["Chicken Ramen"],
     "course": "main course",
     "region": "Japanese",
     "diet": "non-veg"

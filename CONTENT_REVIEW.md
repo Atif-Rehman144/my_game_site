@@ -601,7 +601,7 @@ with "is said to" or "often credited". These are the ones least certain:
 3. Whisk into a thick, slightly lumpy batter and let it rest for a few minutes.
 4. Ladle rounds onto a hot greased griddle and flip each one when bubbles appear on top.
 5. Stack them high and top with a pat of butter and a generous drizzle of syrup.
-6. Served as a fluffy American breakfast stack, often with berries, bananas or bacon.
+6. Served as a fluffy American breakfast stack, often with berries or sliced bananas.
 
 *Fun fact:* In the UK and Ireland, Shrove Tuesday, the day before Lent begins, is popularly known as Pancake Day.
 
@@ -686,8 +686,8 @@ with "is said to" or "often credited". These are the ones least certain:
 
 1. Bones, wheat noodles and soy sauce.
 2. Then: miso or salt seasoning, ginger, garlic, spring onions, nori, sesame oil and eggs.
-3. Boil pork or chicken bones for many hours to make a rich, cloudy broth.
-4. Marinate soft-boiled eggs in soy and slice slow-braised pork belly, called chashu.
+3. Boil chicken bones for many hours to make a rich, cloudy broth.
+4. Marinate soft-boiled eggs in soy and slice slow-braised chicken thigh, called chashu.
 5. Pour hot broth over springy noodles and top with the egg, chashu, nori and spring onions.
 6. Served in a deep bowl and slurped loudly with chopsticks; Japan's beloved noodle soup.
 
