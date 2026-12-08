@@ -85,3 +85,9 @@ Each entry: what was decided, and why. The game's name is deliberately not writt
 - **Content check:** `serving`, `deliveryPrice` and `homeCost` are required only while the round is on, but still checked when filled in.
 - **Tests:** the browser tests play the game as configured (no price round) and check no price screen appears. The price round's rules stay covered by unit tests, which run with the round on.
 - The test that required exactly 60 puzzles now requires at least 30, so adding or retiring puzzles doesn't break it.
+
+## Visitor counting (2026-12-08)
+- The original brief left analytics out; the owner later asked to see how many people visit and play, and set up GoatCounter. It's cookie-free and stores no personal data, so no consent banner is needed.
+- **One setting**, `analyticsCode` in `site.ts`, holds the GoatCounter code (a pasted address is accepted too). Empty means no counting. The script is added to the page only in the production build, so the dev server never loads it, and GoatCounter's own script refuses to count on localhost, so `npm run preview` doesn't count either.
+- **"Finished" is an event**, sent from the guess that ends the dish round, as `finished-won` or `finished-lost`. Sending it from the action rather than from "the game is over" means a refresh or a revisit never counts twice. With the price round on, a finish still means the end of the dish round, because that's when stats and streaks are recorded too.
+- **Tests never load the real counter.** The production tests swap in a stand-in that records the calls, and check that exactly one event is sent and a refresh adds none.

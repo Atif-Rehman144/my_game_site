@@ -13,6 +13,7 @@ import { Resvg } from "@resvg/resvg-js";
 import { copy, fill } from "../src/config/copy.ts";
 import { site } from "../src/config/site.ts";
 import { colors } from "../src/config/theme.ts";
+import { analyticsScript } from "../src/lib/analytics.ts";
 import { STORAGE_KEYS } from "../src/lib/storageKeys.ts";
 import { parseJsonFile, validateContent } from "../src/lib/validate.ts";
 
@@ -243,7 +244,10 @@ export function brandPlugin(): Plugin {
       }
     },
     transformIndexHtml(html) {
-      const values = htmlValues(base);
+      const values: Record<string, string> = {
+        ...htmlValues(base),
+        analytics: isBuild ? analyticsScript(site.analyticsCode) : "",
+      };
       return html.replace(/\{\{(\w+)\}\}/g, (m, key: string) => values[key] ?? m);
     },
     configureServer(server: ViteDevServer) {

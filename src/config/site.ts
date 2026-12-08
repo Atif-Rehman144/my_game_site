@@ -23,6 +23,14 @@ export const site = {
   siteUrl: "https://atif-rehman144.github.io/my_game_site",
 
   /**
+   * Your GoatCounter code, for counting visits and finished games (see
+   * EDITING.md). It's the first part of your GoatCounter address: for
+   * "https://example.goatcounter.com" write "example". Leave it as "" to
+   * count nothing. Only the live site counts; your own computer never does.
+   */
+  analyticsCode: "broyani",
+
+  /**
    * Day 1 of the game, as YYYY-MM-DD. Puzzle #1 is played on this date,
    * puzzle #2 the day after, and so on, by each player's local clock.
    * Don't change this after launch, or everyone's puzzle number jumps.

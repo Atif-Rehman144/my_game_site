@@ -245,6 +245,34 @@ These are in `src/config/site.ts`:
 | `currency` | The symbol shown before prices. |
 | `launchDate` | The date of puzzle #1. **Don't change this after launch**, or every player's puzzle number shifts. |
 
+## See how many people play
+
+Visits and finished games are counted on your GoatCounter dashboard
+(`https://<your code>.goatcounter.com`). The code is set in `src/config/site.ts`:
+
+```ts
+  analyticsCode: "example",
+```
+
+Use the first part of your GoatCounter address (for `example.goatcounter.com`, write
+`example`). Pasting the whole address works too. To stop counting, set it to `""`.
+
+What the dashboard shows:
+
+- **Visits:** the site's own page (`/my_game_site/`) counts people opening the game.
+- **finished-won:** games where the player named the dish.
+- **finished-lost:** games where the player ran out of guesses.
+
+Add the two `finished` numbers together for everyone who finished. Each player counts once
+per day on each device: refreshing the page doesn't count again.
+
+Only the live site counts. Your own computer (`npm run dev` or `npm run preview`) and the
+tests never do. To stop counting your own visits to the live site, open it once with
+`#toggle-goatcounter` added to the end of the address, on each browser you use.
+
+GoatCounter uses no cookies and doesn't track individual people, so players don't need a
+cookie pop-up.
+
 ## Publish your changes
 
 After editing, check that everything still works:

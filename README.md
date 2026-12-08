@@ -100,6 +100,8 @@ e2e/             browser tests (Playwright)
 ```
 
 The stack is Vite, React, TypeScript and Tailwind CSS. Progress and stats are saved in the
-browser's localStorage. There are no accounts, ads, payments or analytics. A placeholder
+browser's localStorage. There are no accounts, ads or payments. Visits and finished games
+are counted with GoatCounter (no cookies, no personal data), set by `analyticsCode` in
+`site.ts` and `src/lib/analytics.ts`; the live build only. A placeholder
 component for a future "extra clue" reward is in
 [src/components/RewardedClueSlot.tsx](src/components/RewardedClueSlot.tsx).

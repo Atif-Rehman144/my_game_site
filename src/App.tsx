@@ -5,6 +5,7 @@ import { useGame } from "./hooks/useGame";
 import { useTheme } from "./hooks/useTheme";
 import { useVisualViewport } from "./hooks/useVisualViewport";
 import { dishById, rules } from "./lib/content";
+import { countFinished } from "./lib/analytics";
 import { cluesRevealed } from "./lib/game";
 import { bestPriceBand, priceFeedback } from "./lib/price";
 import { buildShareText } from "./lib/share";
@@ -126,9 +127,13 @@ export default function App() {
 
   const onGuessDish = (id: string | null) => {
     const used = dishUsed + 1;
-    if (id === answer.id) setAnnouncement(fill(copy.announce.won, { dish: answer.name }));
-    else if (used >= site.dishGuesses) setAnnouncement(fill(copy.announce.lost, { dish: answer.name }));
-    else if (id === null) setAnnouncement(fill(copy.announce.skipped, { n: used + 1 }));
+    if (id === answer.id) {
+      setAnnouncement(fill(copy.announce.won, { dish: answer.name }));
+      countFinished(true);
+    } else if (used >= site.dishGuesses) {
+      setAnnouncement(fill(copy.announce.lost, { dish: answer.name }));
+      countFinished(false);
+    } else if (id === null) setAnnouncement(fill(copy.announce.skipped, { n: used + 1 }));
     else {
       const guess = dishById.get(id)!;
       setAnnouncement(fill(copy.announce.wrong, { dish: guess.name, chips: chipsSentence(guess, answer), n: used + 1 }));
