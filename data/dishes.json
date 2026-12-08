@@ -1,0 +1,2490 @@
+[
+  {
+    "id": "butter-chicken",
+    "name": "Butter Chicken",
+    "aliases": ["Murgh Makhani", "Butter Chicken Masala"],
+    "course": "main course",
+    "region": "North Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "chicken-tikka-masala",
+    "name": "Chicken Tikka Masala",
+    "aliases": ["Chicken Tikka Curry"],
+    "course": "main course",
+    "region": "North Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "chicken-tikka",
+    "name": "Chicken Tikka",
+    "aliases": ["Murgh Tikka"],
+    "course": "starter",
+    "region": "North Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "tandoori-chicken",
+    "name": "Tandoori Chicken",
+    "aliases": ["Tandoori Murgh"],
+    "course": "starter",
+    "region": "North Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "seekh-kebab",
+    "name": "Seekh Kebab",
+    "aliases": ["Seekh Kabab", "Sheekh Kebab"],
+    "course": "starter",
+    "region": "North Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "galouti-kebab",
+    "name": "Galouti Kebab",
+    "aliases": ["Galawati Kebab", "Galouti Kabab"],
+    "course": "starter",
+    "region": "North Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "shami-kebab",
+    "name": "Shami Kebab",
+    "aliases": ["Shami Kabab"],
+    "course": "starter",
+    "region": "North Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "rogan-josh",
+    "name": "Rogan Josh",
+    "aliases": ["Mutton Rogan Josh", "Roghan Josh"],
+    "course": "main course",
+    "region": "North Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "mutton-korma",
+    "name": "Mutton Korma",
+    "aliases": ["Gosht Korma", "Lamb Korma"],
+    "course": "main course",
+    "region": "North Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "chicken-korma",
+    "name": "Chicken Korma",
+    "aliases": ["Murgh Korma"],
+    "course": "main course",
+    "region": "North Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "nihari",
+    "name": "Nihari",
+    "aliases": ["Mutton Nihari", "Nalli Nihari"],
+    "course": "main course",
+    "region": "North Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "kadai-chicken",
+    "name": "Kadai Chicken",
+    "aliases": ["Karahi Chicken", "Chicken Kadhai"],
+    "course": "main course",
+    "region": "North Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "chicken-curry",
+    "name": "Chicken Curry",
+    "aliases": ["Murgh Curry", "Home Style Chicken Curry"],
+    "course": "main course",
+    "region": "North Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "keema-matar",
+    "name": "Keema Matar",
+    "aliases": ["Kheema Matar", "Keema Mutter"],
+    "course": "main course",
+    "region": "North Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "egg-curry",
+    "name": "Egg Curry",
+    "aliases": ["Anda Curry"],
+    "course": "main course",
+    "region": "North Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "amritsari-fish",
+    "name": "Amritsari Fish",
+    "aliases": ["Fish Amritsari", "Amritsari Fish Fry"],
+    "course": "starter",
+    "region": "North Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "lucknowi-biryani",
+    "name": "Lucknowi Biryani",
+    "aliases": ["Awadhi Biryani"],
+    "course": "rice dish",
+    "region": "North Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "egg-bhurji",
+    "name": "Egg Bhurji",
+    "aliases": ["Anda Bhurji"],
+    "course": "breakfast",
+    "region": "North Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "dal-makhani",
+    "name": "Dal Makhani",
+    "aliases": ["Dal Makhni", "Maa Ki Dal"],
+    "course": "main course",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "dal-tadka",
+    "name": "Dal Tadka",
+    "aliases": ["Dal Fry", "Yellow Dal"],
+    "course": "main course",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "chole-bhature",
+    "name": "Chole Bhature",
+    "aliases": ["Chole Bhatura", "Chhole Bhature"],
+    "course": "main course",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "chana-masala",
+    "name": "Chana Masala",
+    "aliases": ["Chole", "Chhole", "Punjabi Chole"],
+    "course": "main course",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "rajma-chawal",
+    "name": "Rajma Chawal",
+    "aliases": ["Rajma Rice", "Rajma"],
+    "course": "main course",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "kadhi-chawal",
+    "name": "Kadhi Chawal",
+    "aliases": ["Kadhi Pakora", "Punjabi Kadhi"],
+    "course": "main course",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "aloo-paratha",
+    "name": "Aloo Paratha",
+    "aliases": ["Alu Paratha", "Aloo Parantha"],
+    "course": "breakfast",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "gobi-paratha",
+    "name": "Gobi Paratha",
+    "aliases": ["Gobhi Paratha", "Gobi Parantha"],
+    "course": "breakfast",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "paneer-paratha",
+    "name": "Paneer Paratha",
+    "aliases": ["Paneer Parantha"],
+    "course": "breakfast",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "aloo-puri",
+    "name": "Aloo Puri",
+    "aliases": ["Puri Sabzi", "Poori Bhaji", "Aloo Poori"],
+    "course": "breakfast",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "butter-naan",
+    "name": "Butter Naan",
+    "aliases": ["Naan", "Nan"],
+    "course": "bread",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "garlic-naan",
+    "name": "Garlic Naan",
+    "aliases": ["Lahsuni Naan"],
+    "course": "bread",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "tandoori-roti",
+    "name": "Tandoori Roti",
+    "aliases": ["Tandoori Rotti"],
+    "course": "bread",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "lachha-paratha",
+    "name": "Lachha Paratha",
+    "aliases": ["Laccha Paratha", "Lachha Parantha"],
+    "course": "bread",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "amritsari-kulcha",
+    "name": "Amritsari Kulcha",
+    "aliases": ["Kulcha", "Amritsari Kulche"],
+    "course": "bread",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "missi-roti",
+    "name": "Missi Roti",
+    "aliases": [],
+    "course": "bread",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "makki-di-roti",
+    "name": "Makki di Roti",
+    "aliases": ["Makki ki Roti", "Makke di Roti"],
+    "course": "bread",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "sarson-ka-saag",
+    "name": "Sarson ka Saag",
+    "aliases": ["Sarson da Saag", "Saag"],
+    "course": "main course",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "palak-paneer",
+    "name": "Palak Paneer",
+    "aliases": ["Saag Paneer"],
+    "course": "main course",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "paneer-butter-masala",
+    "name": "Paneer Butter Masala",
+    "aliases": ["Paneer Makhani", "Paneer Makhanwala"],
+    "course": "main course",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "shahi-paneer",
+    "name": "Shahi Paneer",
+    "aliases": [],
+    "course": "main course",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "kadai-paneer",
+    "name": "Kadai Paneer",
+    "aliases": ["Karahi Paneer", "Kadhai Paneer"],
+    "course": "main course",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "matar-paneer",
+    "name": "Matar Paneer",
+    "aliases": ["Mutter Paneer"],
+    "course": "main course",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "paneer-bhurji",
+    "name": "Paneer Bhurji",
+    "aliases": [],
+    "course": "main course",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "paneer-tikka",
+    "name": "Paneer Tikka",
+    "aliases": [],
+    "course": "starter",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "malai-kofta",
+    "name": "Malai Kofta",
+    "aliases": [],
+    "course": "main course",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "aloo-gobi",
+    "name": "Aloo Gobi",
+    "aliases": ["Aloo Gobhi"],
+    "course": "main course",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "baingan-bharta",
+    "name": "Baingan Bharta",
+    "aliases": ["Baingan ka Bharta", "Bharta"],
+    "course": "main course",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "dum-aloo",
+    "name": "Dum Aloo",
+    "aliases": ["Kashmiri Dum Aloo"],
+    "course": "main course",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "bhindi-masala",
+    "name": "Bhindi Masala",
+    "aliases": ["Bhindi Fry", "Okra Masala"],
+    "course": "main course",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "navratan-korma",
+    "name": "Navratan Korma",
+    "aliases": ["Navratna Korma"],
+    "course": "main course",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "jeera-rice",
+    "name": "Jeera Rice",
+    "aliases": ["Zeera Rice"],
+    "course": "rice dish",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "veg-pulao",
+    "name": "Veg Pulao",
+    "aliases": ["Pulao", "Pulav", "Vegetable Pulao"],
+    "course": "rice dish",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "veg-biryani",
+    "name": "Veg Biryani",
+    "aliases": ["Vegetable Biryani", "Veg Biriyani"],
+    "course": "rice dish",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "khichdi",
+    "name": "Khichdi",
+    "aliases": ["Khichri", "Khichadi", "Dal Khichdi"],
+    "course": "rice dish",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "samosa",
+    "name": "Samosa",
+    "aliases": ["Samose", "Aloo Samosa"],
+    "course": "snack",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "kachori",
+    "name": "Kachori",
+    "aliases": ["Khasta Kachori", "Pyaaz Kachori"],
+    "course": "snack",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "aloo-tikki",
+    "name": "Aloo Tikki",
+    "aliases": ["Aloo Tikki Chaat", "Tikki"],
+    "course": "snack",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "pani-puri",
+    "name": "Pani Puri",
+    "aliases": ["Golgappa", "Gol Gappe", "Puchka", "Phuchka", "Panipuri"],
+    "course": "snack",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "papdi-chaat",
+    "name": "Papdi Chaat",
+    "aliases": ["Papri Chaat"],
+    "course": "snack",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "dahi-bhalla",
+    "name": "Dahi Bhalla",
+    "aliases": ["Dahi Bhalle", "Dahi Vada"],
+    "course": "snack",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "raj-kachori",
+    "name": "Raj Kachori",
+    "aliases": [],
+    "course": "snack",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "chole-kulche",
+    "name": "Chole Kulche",
+    "aliases": ["Chhole Kulche", "Matar Kulcha"],
+    "course": "snack",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "pakora",
+    "name": "Pakora",
+    "aliases": ["Pakoda", "Bhajiya", "Onion Pakoda"],
+    "course": "snack",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "bread-pakora",
+    "name": "Bread Pakora",
+    "aliases": ["Bread Pakoda"],
+    "course": "snack",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "gulab-jamun",
+    "name": "Gulab Jamun",
+    "aliases": ["Gulaab Jamun", "Gulab Jamoon"],
+    "course": "dessert",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "jalebi",
+    "name": "Jalebi",
+    "aliases": ["Jilebi", "Jalabi"],
+    "course": "dessert",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "gajar-ka-halwa",
+    "name": "Gajar ka Halwa",
+    "aliases": ["Gajar Halwa", "Gajrela", "Carrot Halwa"],
+    "course": "dessert",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "kheer",
+    "name": "Kheer",
+    "aliases": ["Chawal ki Kheer", "Rice Kheer"],
+    "course": "dessert",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "rabri",
+    "name": "Rabri",
+    "aliases": ["Rabdi"],
+    "course": "dessert",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "kulfi",
+    "name": "Kulfi",
+    "aliases": ["Malai Kulfi"],
+    "course": "dessert",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "phirni",
+    "name": "Phirni",
+    "aliases": ["Firni"],
+    "course": "dessert",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "moong-dal-halwa",
+    "name": "Moong Dal Halwa",
+    "aliases": [],
+    "course": "dessert",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "imarti",
+    "name": "Imarti",
+    "aliases": ["Amriti"],
+    "course": "dessert",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "shahi-tukda",
+    "name": "Shahi Tukda",
+    "aliases": ["Shahi Tukra", "Double ka Meetha"],
+    "course": "dessert",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "sheer-khurma",
+    "name": "Sheer Khurma",
+    "aliases": ["Sheer Korma"],
+    "course": "dessert",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "kaju-katli",
+    "name": "Kaju Katli",
+    "aliases": ["Kaju Barfi", "Kaju Katri"],
+    "course": "dessert",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "lassi",
+    "name": "Lassi",
+    "aliases": ["Sweet Lassi", "Punjabi Lassi"],
+    "course": "drink",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "mango-lassi",
+    "name": "Mango Lassi",
+    "aliases": ["Aam Lassi"],
+    "course": "drink",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "masala-chai",
+    "name": "Masala Chai",
+    "aliases": ["Chai", "Cutting Chai", "Tea"],
+    "course": "drink",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "jaljeera",
+    "name": "Jaljeera",
+    "aliases": ["Jal Jeera"],
+    "course": "drink",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "thandai",
+    "name": "Thandai",
+    "aliases": [],
+    "course": "drink",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "kashmiri-kahwa",
+    "name": "Kashmiri Kahwa",
+    "aliases": ["Kahwa", "Kehwa"],
+    "course": "drink",
+    "region": "North Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "masala-dosa",
+    "name": "Masala Dosa",
+    "aliases": ["Masala Dose", "Masala Dosai"],
+    "course": "breakfast",
+    "region": "South Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "plain-dosa",
+    "name": "Plain Dosa",
+    "aliases": ["Sada Dosa", "Dosa", "Dosai"],
+    "course": "breakfast",
+    "region": "South Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "rava-dosa",
+    "name": "Rava Dosa",
+    "aliases": ["Rava Dose", "Sooji Dosa"],
+    "course": "breakfast",
+    "region": "South Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "mysore-masala-dosa",
+    "name": "Mysore Masala Dosa",
+    "aliases": [],
+    "course": "breakfast",
+    "region": "South Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "neer-dosa",
+    "name": "Neer Dosa",
+    "aliases": [],
+    "course": "breakfast",
+    "region": "South Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "set-dosa",
+    "name": "Set Dosa",
+    "aliases": [],
+    "course": "breakfast",
+    "region": "South Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "idli",
+    "name": "Idli",
+    "aliases": ["Idli Sambar", "Idly"],
+    "course": "breakfast",
+    "region": "South Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "rava-idli",
+    "name": "Rava Idli",
+    "aliases": [],
+    "course": "breakfast",
+    "region": "South Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "medu-vada",
+    "name": "Medu Vada",
+    "aliases": ["Vada", "Vadai", "Ulundu Vadai", "Uzhunnu Vada", "Medu Wada"],
+    "course": "breakfast",
+    "region": "South Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "sambar-vada",
+    "name": "Sambar Vada",
+    "aliases": ["Sambhar Vada"],
+    "course": "breakfast",
+    "region": "South Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "uttapam",
+    "name": "Uttapam",
+    "aliases": ["Uthappam", "Oothappam", "Uttappa"],
+    "course": "breakfast",
+    "region": "South Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "upma",
+    "name": "Upma",
+    "aliases": ["Uppittu", "Rava Upma", "Uppuma"],
+    "course": "breakfast",
+    "region": "South Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "pongal",
+    "name": "Pongal",
+    "aliases": ["Ven Pongal", "Khara Pongal"],
+    "course": "breakfast",
+    "region": "South Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "appam",
+    "name": "Appam",
+    "aliases": ["Appam with Stew", "Palappam", "Aappam"],
+    "course": "breakfast",
+    "region": "South Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "puttu",
+    "name": "Puttu",
+    "aliases": ["Puttu Kadala"],
+    "course": "breakfast",
+    "region": "South Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "idiyappam",
+    "name": "Idiyappam",
+    "aliases": ["String Hoppers", "Nool Puttu"],
+    "course": "breakfast",
+    "region": "South Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "pesarattu",
+    "name": "Pesarattu",
+    "aliases": ["Pesarattu Upma"],
+    "course": "breakfast",
+    "region": "South Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "paniyaram",
+    "name": "Paniyaram",
+    "aliases": ["Kuzhi Paniyaram", "Paddu", "Gunta Ponganalu"],
+    "course": "breakfast",
+    "region": "South Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "sambar",
+    "name": "Sambar",
+    "aliases": ["Sambhar"],
+    "course": "side dish",
+    "region": "South Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "rasam",
+    "name": "Rasam",
+    "aliases": ["Saaru", "Chaaru"],
+    "course": "soup",
+    "region": "South Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "avial",
+    "name": "Avial",
+    "aliases": ["Aviyal"],
+    "course": "side dish",
+    "region": "South Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "coconut-chutney",
+    "name": "Coconut Chutney",
+    "aliases": ["Nariyal Chutney"],
+    "course": "side dish",
+    "region": "South Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "curd-rice",
+    "name": "Curd Rice",
+    "aliases": ["Thayir Sadam", "Mosaranna", "Dahi Chawal"],
+    "course": "rice dish",
+    "region": "South Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "lemon-rice",
+    "name": "Lemon Rice",
+    "aliases": ["Chitranna", "Elumichai Sadam"],
+    "course": "rice dish",
+    "region": "South Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "tamarind-rice",
+    "name": "Tamarind Rice",
+    "aliases": ["Puliyogare", "Puliyodarai", "Pulihora"],
+    "course": "rice dish",
+    "region": "South Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "bisi-bele-bath",
+    "name": "Bisi Bele Bath",
+    "aliases": ["Bisibelebath", "Bisi Bele Baath", "Sambar Rice"],
+    "course": "rice dish",
+    "region": "South Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "chicken-biryani",
+    "name": "Chicken Biryani",
+    "aliases": ["Hyderabadi Biryani", "Hyderabadi Chicken Biryani", "Chicken Dum Biryani", "Chicken Biriyani"],
+    "course": "rice dish",
+    "region": "South Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "mutton-biryani",
+    "name": "Mutton Biryani",
+    "aliases": ["Hyderabadi Mutton Biryani", "Gosht Biryani", "Mutton Biriyani"],
+    "course": "rice dish",
+    "region": "South Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "haleem",
+    "name": "Haleem",
+    "aliases": ["Hyderabadi Haleem"],
+    "course": "main course",
+    "region": "South Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "chicken-65",
+    "name": "Chicken 65",
+    "aliases": [],
+    "course": "starter",
+    "region": "South Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "chettinad-chicken",
+    "name": "Chettinad Chicken",
+    "aliases": ["Chicken Chettinad"],
+    "course": "main course",
+    "region": "South Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "kerala-fish-curry",
+    "name": "Kerala Fish Curry",
+    "aliases": ["Meen Curry", "Meen Kuzhambu"],
+    "course": "main course",
+    "region": "South Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "chicken-ghee-roast",
+    "name": "Chicken Ghee Roast",
+    "aliases": ["Mangalorean Ghee Roast", "Ghee Roast"],
+    "course": "main course",
+    "region": "South Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "gongura-mutton",
+    "name": "Gongura Mutton",
+    "aliases": ["Gongura Mamsam"],
+    "course": "main course",
+    "region": "South Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "kothu-parotta",
+    "name": "Kothu Parotta",
+    "aliases": ["Kothu Porotta"],
+    "course": "main course",
+    "region": "South Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "malabar-parotta",
+    "name": "Malabar Parotta",
+    "aliases": ["Kerala Parotta", "Parotta", "Porotta", "Barotta"],
+    "course": "bread",
+    "region": "South Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "ragi-mudde",
+    "name": "Ragi Mudde",
+    "aliases": ["Ragi Ball"],
+    "course": "main course",
+    "region": "South Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "payasam",
+    "name": "Payasam",
+    "aliases": ["Paal Payasam", "Semiya Payasam", "Pradhaman"],
+    "course": "dessert",
+    "region": "South Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "mysore-pak",
+    "name": "Mysore Pak",
+    "aliases": ["Mysore Paak"],
+    "course": "dessert",
+    "region": "South Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "kesari-bath",
+    "name": "Kesari Bath",
+    "aliases": ["Rava Kesari", "Kesari"],
+    "course": "dessert",
+    "region": "South Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "qubani-ka-meetha",
+    "name": "Qubani ka Meetha",
+    "aliases": ["Khubani ka Meetha"],
+    "course": "dessert",
+    "region": "South Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "unniyappam",
+    "name": "Unniyappam",
+    "aliases": ["Unni Appam"],
+    "course": "dessert",
+    "region": "South Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "filter-coffee",
+    "name": "Filter Coffee",
+    "aliases": ["Kaapi", "Madras Filter Coffee", "South Indian Coffee"],
+    "course": "drink",
+    "region": "South Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "mirchi-bajji",
+    "name": "Mirchi Bajji",
+    "aliases": ["Mirapakaya Bajji", "Mirchi Bhajji"],
+    "course": "snack",
+    "region": "South Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "bonda",
+    "name": "Bonda",
+    "aliases": ["Aloo Bonda", "Mysore Bonda"],
+    "course": "snack",
+    "region": "South Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "banana-chips",
+    "name": "Banana Chips",
+    "aliases": ["Kerala Banana Chips", "Nendran Chips"],
+    "course": "snack",
+    "region": "South Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "pazham-pori",
+    "name": "Pazham Pori",
+    "aliases": ["Ethakka Appam", "Banana Fritters"],
+    "course": "snack",
+    "region": "South Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "pav-bhaji",
+    "name": "Pav Bhaji",
+    "aliases": ["Paav Bhaji", "Pao Bhaji"],
+    "course": "snack",
+    "region": "West Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "vada-pav",
+    "name": "Vada Pav",
+    "aliases": ["Wada Pav", "Vadapav", "Bombay Burger"],
+    "course": "snack",
+    "region": "West Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "misal-pav",
+    "name": "Misal Pav",
+    "aliases": ["Misal", "Missal Pav"],
+    "course": "snack",
+    "region": "West Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "keema-pav",
+    "name": "Keema Pav",
+    "aliases": ["Kheema Pav"],
+    "course": "snack",
+    "region": "West Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "dabeli",
+    "name": "Dabeli",
+    "aliases": ["Kutchi Dabeli"],
+    "course": "snack",
+    "region": "West Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "sev-puri",
+    "name": "Sev Puri",
+    "aliases": ["Shev Puri"],
+    "course": "snack",
+    "region": "West Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "bhel-puri",
+    "name": "Bhel Puri",
+    "aliases": ["Bhel", "Bhelpuri"],
+    "course": "snack",
+    "region": "West Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "ragda-pattice",
+    "name": "Ragda Pattice",
+    "aliases": ["Ragda Patties"],
+    "course": "snack",
+    "region": "West Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "bombay-sandwich",
+    "name": "Bombay Sandwich",
+    "aliases": ["Mumbai Sandwich", "Veg Grilled Sandwich"],
+    "course": "snack",
+    "region": "West Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "frankie",
+    "name": "Frankie",
+    "aliases": ["Bombay Frankie", "Mumbai Frankie"],
+    "course": "snack",
+    "region": "West Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "poha",
+    "name": "Poha",
+    "aliases": ["Kanda Poha", "Pohe", "Batata Poha"],
+    "course": "breakfast",
+    "region": "West Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "sabudana-khichdi",
+    "name": "Sabudana Khichdi",
+    "aliases": ["Sago Khichdi", "Sabudana Khichadi"],
+    "course": "breakfast",
+    "region": "West Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "sabudana-vada",
+    "name": "Sabudana Vada",
+    "aliases": ["Sago Vada"],
+    "course": "snack",
+    "region": "West Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "bun-maska",
+    "name": "Bun Maska",
+    "aliases": ["Brun Maska"],
+    "course": "breakfast",
+    "region": "West Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "dhokla",
+    "name": "Dhokla",
+    "aliases": ["Khaman", "Khaman Dhokla"],
+    "course": "snack",
+    "region": "West Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "khandvi",
+    "name": "Khandvi",
+    "aliases": ["Suralichi Vadi"],
+    "course": "snack",
+    "region": "West Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "fafda-jalebi",
+    "name": "Fafda Jalebi",
+    "aliases": ["Fafda"],
+    "course": "snack",
+    "region": "West Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "handvo",
+    "name": "Handvo",
+    "aliases": [],
+    "course": "snack",
+    "region": "West Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "patra",
+    "name": "Patra",
+    "aliases": ["Patrode", "Alu Vadi"],
+    "course": "snack",
+    "region": "West Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "thepla",
+    "name": "Thepla",
+    "aliases": ["Methi Thepla"],
+    "course": "bread",
+    "region": "West Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "undhiyu",
+    "name": "Undhiyu",
+    "aliases": ["Undhiyo"],
+    "course": "main course",
+    "region": "West Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "gujarati-kadhi",
+    "name": "Gujarati Kadhi",
+    "aliases": [],
+    "course": "main course",
+    "region": "West Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "pithla-bhakri",
+    "name": "Pithla Bhakri",
+    "aliases": ["Zunka Bhakar"],
+    "course": "main course",
+    "region": "West Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "dal-baati-churma",
+    "name": "Dal Baati Churma",
+    "aliases": ["Dal Bati", "Daal Baati", "Dal Bati Churma"],
+    "course": "main course",
+    "region": "West Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "gatte-ki-sabzi",
+    "name": "Gatte ki Sabzi",
+    "aliases": ["Gatte ki Sabji", "Gatta Curry"],
+    "course": "main course",
+    "region": "West Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "mirchi-vada",
+    "name": "Mirchi Vada",
+    "aliases": ["Mirchi Bada"],
+    "course": "snack",
+    "region": "West Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "laal-maas",
+    "name": "Laal Maas",
+    "aliases": ["Lal Maas"],
+    "course": "main course",
+    "region": "West Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "pork-vindaloo",
+    "name": "Pork Vindaloo",
+    "aliases": ["Vindaloo", "Vindalho"],
+    "course": "main course",
+    "region": "West Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "goan-fish-curry",
+    "name": "Goan Fish Curry",
+    "aliases": ["Xitt Codi", "Goan Fish Curry Rice"],
+    "course": "main course",
+    "region": "West Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "chicken-xacuti",
+    "name": "Chicken Xacuti",
+    "aliases": ["Xacuti", "Shagoti"],
+    "course": "main course",
+    "region": "West Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "kolhapuri-chicken",
+    "name": "Kolhapuri Chicken",
+    "aliases": ["Chicken Kolhapuri", "Tambda Rassa"],
+    "course": "main course",
+    "region": "West Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "bombil-fry",
+    "name": "Bombil Fry",
+    "aliases": ["Bombay Duck Fry"],
+    "course": "starter",
+    "region": "West Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "puran-poli",
+    "name": "Puran Poli",
+    "aliases": ["Puran Puri", "Holige", "Obbattu", "Bobbatlu"],
+    "course": "dessert",
+    "region": "West Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "modak",
+    "name": "Modak",
+    "aliases": ["Ukadiche Modak", "Modakam"],
+    "course": "dessert",
+    "region": "West Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "shrikhand",
+    "name": "Shrikhand",
+    "aliases": ["Shrikhand Puri"],
+    "course": "dessert",
+    "region": "West Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "basundi",
+    "name": "Basundi",
+    "aliases": [],
+    "course": "dessert",
+    "region": "West Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "aamras",
+    "name": "Aamras",
+    "aliases": ["Aamras Puri", "Mango Pulp"],
+    "course": "dessert",
+    "region": "West Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "ghewar",
+    "name": "Ghewar",
+    "aliases": ["Ghevar"],
+    "course": "dessert",
+    "region": "West Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "falooda",
+    "name": "Falooda",
+    "aliases": ["Faluda", "Kulfi Falooda"],
+    "course": "dessert",
+    "region": "West Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "bebinca",
+    "name": "Bebinca",
+    "aliases": ["Bibik"],
+    "course": "dessert",
+    "region": "West Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "sol-kadhi",
+    "name": "Sol Kadhi",
+    "aliases": ["Solkadhi"],
+    "course": "drink",
+    "region": "West Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "rasgulla",
+    "name": "Rasgulla",
+    "aliases": ["Rosogolla", "Rasagola", "Roshogolla", "Rasagulla"],
+    "course": "dessert",
+    "region": "East Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "sandesh",
+    "name": "Sandesh",
+    "aliases": ["Shondesh"],
+    "course": "dessert",
+    "region": "East Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "mishti-doi",
+    "name": "Mishti Doi",
+    "aliases": ["Misti Doi", "Mishti Dahi", "Sweet Curd"],
+    "course": "dessert",
+    "region": "East Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "rasmalai",
+    "name": "Rasmalai",
+    "aliases": ["Ras Malai", "Roshomalai"],
+    "course": "dessert",
+    "region": "East Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "cham-cham",
+    "name": "Cham Cham",
+    "aliases": ["Chomchom", "Chum Chum"],
+    "course": "dessert",
+    "region": "East Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "malpua",
+    "name": "Malpua",
+    "aliases": ["Malpoa"],
+    "course": "dessert",
+    "region": "East Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "chhena-poda",
+    "name": "Chhena Poda",
+    "aliases": ["Chenna Poda"],
+    "course": "dessert",
+    "region": "East Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "thekua",
+    "name": "Thekua",
+    "aliases": ["Khajuria"],
+    "course": "snack",
+    "region": "East Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "litti-chokha",
+    "name": "Litti Chokha",
+    "aliases": ["Litti"],
+    "course": "main course",
+    "region": "East Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "sattu-paratha",
+    "name": "Sattu Paratha",
+    "aliases": ["Sattu Parantha"],
+    "course": "breakfast",
+    "region": "East Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "luchi",
+    "name": "Luchi",
+    "aliases": ["Luchi Alur Dom"],
+    "course": "breakfast",
+    "region": "East Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "aloo-posto",
+    "name": "Aloo Posto",
+    "aliases": ["Alu Posto"],
+    "course": "main course",
+    "region": "East Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "dalma",
+    "name": "Dalma",
+    "aliases": [],
+    "course": "main course",
+    "region": "East Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "pakhala",
+    "name": "Pakhala",
+    "aliases": ["Pakhala Bhata"],
+    "course": "rice dish",
+    "region": "East Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "jhal-muri",
+    "name": "Jhal Muri",
+    "aliases": ["Jhalmuri"],
+    "course": "snack",
+    "region": "East Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "ghugni",
+    "name": "Ghugni",
+    "aliases": ["Ghugni Chaat"],
+    "course": "snack",
+    "region": "East Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "macher-jhol",
+    "name": "Macher Jhol",
+    "aliases": ["Machher Jhol", "Maacher Jhol", "Bengali Fish Curry"],
+    "course": "main course",
+    "region": "East Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "shorshe-ilish",
+    "name": "Shorshe Ilish",
+    "aliases": ["Sorshe Ilish", "Hilsa in Mustard"],
+    "course": "main course",
+    "region": "East Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "chingri-malai-curry",
+    "name": "Chingri Malai Curry",
+    "aliases": ["Prawn Malai Curry", "Chingri Malaikari"],
+    "course": "main course",
+    "region": "East Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "kosha-mangsho",
+    "name": "Kosha Mangsho",
+    "aliases": ["Bengali Mutton Curry"],
+    "course": "main course",
+    "region": "East Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "chicken-rezala",
+    "name": "Chicken Rezala",
+    "aliases": ["Rezala"],
+    "course": "main course",
+    "region": "East Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "kolkata-biryani",
+    "name": "Kolkata Biryani",
+    "aliases": ["Calcutta Biryani"],
+    "course": "rice dish",
+    "region": "East Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "kathi-roll",
+    "name": "Kathi Roll",
+    "aliases": ["Kati Roll", "Chicken Kathi Roll", "Kolkata Roll", "Egg Roll"],
+    "course": "snack",
+    "region": "East Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "mughlai-paratha",
+    "name": "Mughlai Paratha",
+    "aliases": ["Moglai Porota"],
+    "course": "snack",
+    "region": "East Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "kolkata-fish-fry",
+    "name": "Kolkata Fish Fry",
+    "aliases": ["Bengali Fish Fry"],
+    "course": "starter",
+    "region": "East Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "chicken-momos",
+    "name": "Chicken Momos",
+    "aliases": ["Momos", "Momo", "Chicken Momo", "Steamed Momos"],
+    "course": "snack",
+    "region": "Northeast Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "veg-momos",
+    "name": "Veg Momos",
+    "aliases": ["Veg Momo", "Vegetable Momos"],
+    "course": "snack",
+    "region": "Northeast Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "thukpa",
+    "name": "Thukpa",
+    "aliases": ["Thupka", "Chicken Thukpa"],
+    "course": "main course",
+    "region": "Northeast Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "masor-tenga",
+    "name": "Masor Tenga",
+    "aliases": ["Fish Tenga", "Assamese Fish Curry"],
+    "course": "main course",
+    "region": "Northeast Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "pork-with-bamboo-shoot",
+    "name": "Pork with Bamboo Shoot",
+    "aliases": ["Pork Bamboo Shoot", "Naga Pork"],
+    "course": "main course",
+    "region": "Northeast Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "jadoh",
+    "name": "Jadoh",
+    "aliases": [],
+    "course": "rice dish",
+    "region": "Northeast Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "sha-phaley",
+    "name": "Sha Phaley",
+    "aliases": ["Shaphaley"],
+    "course": "snack",
+    "region": "Northeast Indian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "laphing",
+    "name": "Laphing",
+    "aliases": [],
+    "course": "snack",
+    "region": "Northeast Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "tingmo",
+    "name": "Tingmo",
+    "aliases": [],
+    "course": "bread",
+    "region": "Northeast Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "aloo-pitika",
+    "name": "Aloo Pitika",
+    "aliases": ["Alu Pitika"],
+    "course": "side dish",
+    "region": "Northeast Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "pitha",
+    "name": "Pitha",
+    "aliases": ["Til Pitha", "Assamese Pitha"],
+    "course": "dessert",
+    "region": "Northeast Indian",
+    "diet": "veg"
+  },
+  {
+    "id": "gobi-manchurian",
+    "name": "Gobi Manchurian",
+    "aliases": ["Gobhi Manchurian", "Cauliflower Manchurian", "Gobi Manchuri"],
+    "course": "starter",
+    "region": "Indo-Chinese",
+    "diet": "veg"
+  },
+  {
+    "id": "veg-manchurian",
+    "name": "Veg Manchurian",
+    "aliases": ["Manchurian", "Vegetable Manchurian"],
+    "course": "starter",
+    "region": "Indo-Chinese",
+    "diet": "veg"
+  },
+  {
+    "id": "chilli-chicken",
+    "name": "Chilli Chicken",
+    "aliases": ["Chicken Chilli"],
+    "course": "starter",
+    "region": "Indo-Chinese",
+    "diet": "non-veg"
+  },
+  {
+    "id": "chilli-paneer",
+    "name": "Chilli Paneer",
+    "aliases": ["Paneer Chilli"],
+    "course": "starter",
+    "region": "Indo-Chinese",
+    "diet": "veg"
+  },
+  {
+    "id": "chicken-lollipop",
+    "name": "Chicken Lollipop",
+    "aliases": ["Drums of Heaven"],
+    "course": "starter",
+    "region": "Indo-Chinese",
+    "diet": "non-veg"
+  },
+  {
+    "id": "honey-chilli-potato",
+    "name": "Honey Chilli Potato",
+    "aliases": ["Honey Chilli Potatoes"],
+    "course": "starter",
+    "region": "Indo-Chinese",
+    "diet": "veg"
+  },
+  {
+    "id": "spring-rolls",
+    "name": "Spring Rolls",
+    "aliases": ["Spring Roll", "Veg Spring Roll"],
+    "course": "starter",
+    "region": "Indo-Chinese",
+    "diet": "veg"
+  },
+  {
+    "id": "hakka-noodles",
+    "name": "Hakka Noodles",
+    "aliases": ["Veg Hakka Noodles", "Chowmein", "Chow Mein"],
+    "course": "main course",
+    "region": "Indo-Chinese",
+    "diet": "veg"
+  },
+  {
+    "id": "american-chopsuey",
+    "name": "American Chopsuey",
+    "aliases": ["Chop Suey"],
+    "course": "main course",
+    "region": "Indo-Chinese",
+    "diet": "veg"
+  },
+  {
+    "id": "veg-fried-rice",
+    "name": "Veg Fried Rice",
+    "aliases": ["Fried Rice", "Vegetable Fried Rice"],
+    "course": "rice dish",
+    "region": "Indo-Chinese",
+    "diet": "veg"
+  },
+  {
+    "id": "chicken-fried-rice",
+    "name": "Chicken Fried Rice",
+    "aliases": [],
+    "course": "rice dish",
+    "region": "Indo-Chinese",
+    "diet": "non-veg"
+  },
+  {
+    "id": "schezwan-fried-rice",
+    "name": "Schezwan Fried Rice",
+    "aliases": ["Szechuan Fried Rice", "Schezwan Rice"],
+    "course": "rice dish",
+    "region": "Indo-Chinese",
+    "diet": "veg"
+  },
+  {
+    "id": "manchow-soup",
+    "name": "Manchow Soup",
+    "aliases": ["Veg Manchow Soup"],
+    "course": "soup",
+    "region": "Indo-Chinese",
+    "diet": "veg"
+  },
+  {
+    "id": "hot-and-sour-soup",
+    "name": "Hot and Sour Soup",
+    "aliases": ["Hot n Sour Soup"],
+    "course": "soup",
+    "region": "Indo-Chinese",
+    "diet": "veg"
+  },
+  {
+    "id": "sweet-corn-soup",
+    "name": "Sweet Corn Soup",
+    "aliases": ["Veg Sweet Corn Soup"],
+    "course": "soup",
+    "region": "Indo-Chinese",
+    "diet": "veg"
+  },
+  {
+    "id": "margherita-pizza",
+    "name": "Margherita Pizza",
+    "aliases": ["Pizza Margherita", "Margarita Pizza", "Cheese Pizza"],
+    "course": "main course",
+    "region": "Italian",
+    "diet": "veg"
+  },
+  {
+    "id": "pepperoni-pizza",
+    "name": "Pepperoni Pizza",
+    "aliases": [],
+    "course": "main course",
+    "region": "Italian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "spaghetti-bolognese",
+    "name": "Spaghetti Bolognese",
+    "aliases": ["Spag Bol", "Spaghetti Bolognaise", "Pasta Bolognese"],
+    "course": "main course",
+    "region": "Italian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "penne-arrabbiata",
+    "name": "Penne Arrabbiata",
+    "aliases": ["Arrabbiata Pasta", "Red Sauce Pasta", "Penne Arrabiata"],
+    "course": "main course",
+    "region": "Italian",
+    "diet": "veg"
+  },
+  {
+    "id": "fettuccine-alfredo",
+    "name": "Fettuccine Alfredo",
+    "aliases": ["Alfredo Pasta", "White Sauce Pasta", "Pasta Alfredo"],
+    "course": "main course",
+    "region": "Italian",
+    "diet": "veg"
+  },
+  {
+    "id": "spaghetti-carbonara",
+    "name": "Spaghetti Carbonara",
+    "aliases": ["Carbonara"],
+    "course": "main course",
+    "region": "Italian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "pesto-pasta",
+    "name": "Pesto Pasta",
+    "aliases": ["Pasta al Pesto"],
+    "course": "main course",
+    "region": "Italian",
+    "diet": "veg"
+  },
+  {
+    "id": "lasagna",
+    "name": "Lasagna",
+    "aliases": ["Lasagne"],
+    "course": "main course",
+    "region": "Italian",
+    "diet": "non-veg"
+  },
+  {
+    "id": "mushroom-risotto",
+    "name": "Mushroom Risotto",
+    "aliases": ["Risotto"],
+    "course": "main course",
+    "region": "Italian",
+    "diet": "veg"
+  },
+  {
+    "id": "calzone",
+    "name": "Calzone",
+    "aliases": [],
+    "course": "main course",
+    "region": "Italian",
+    "diet": "veg"
+  },
+  {
+    "id": "garlic-bread",
+    "name": "Garlic Bread",
+    "aliases": ["Cheesy Garlic Bread"],
+    "course": "starter",
+    "region": "Italian",
+    "diet": "veg"
+  },
+  {
+    "id": "bruschetta",
+    "name": "Bruschetta",
+    "aliases": [],
+    "course": "starter",
+    "region": "Italian",
+    "diet": "veg"
+  },
+  {
+    "id": "minestrone-soup",
+    "name": "Minestrone Soup",
+    "aliases": ["Minestrone"],
+    "course": "soup",
+    "region": "Italian",
+    "diet": "veg"
+  },
+  {
+    "id": "tiramisu",
+    "name": "Tiramisu",
+    "aliases": ["Tiramisù"],
+    "course": "dessert",
+    "region": "Italian",
+    "diet": "veg"
+  },
+  {
+    "id": "panna-cotta",
+    "name": "Panna Cotta",
+    "aliases": ["Pannacotta"],
+    "course": "dessert",
+    "region": "Italian",
+    "diet": "veg"
+  },
+  {
+    "id": "cappuccino",
+    "name": "Cappuccino",
+    "aliases": ["Coffee"],
+    "course": "drink",
+    "region": "Italian",
+    "diet": "veg"
+  },
+  {
+    "id": "chicken-burger",
+    "name": "Chicken Burger",
+    "aliases": ["Burger", "Crispy Chicken Burger", "Zinger Burger"],
+    "course": "snack",
+    "region": "American",
+    "diet": "non-veg"
+  },
+  {
+    "id": "veg-burger",
+    "name": "Veg Burger",
+    "aliases": ["Aloo Tikki Burger"],
+    "course": "snack",
+    "region": "American",
+    "diet": "veg"
+  },
+  {
+    "id": "cheeseburger",
+    "name": "Cheeseburger",
+    "aliases": ["Hamburger", "Beef Burger"],
+    "course": "snack",
+    "region": "American",
+    "diet": "non-veg"
+  },
+  {
+    "id": "hot-dog",
+    "name": "Hot Dog",
+    "aliases": ["Hotdog"],
+    "course": "snack",
+    "region": "American",
+    "diet": "non-veg"
+  },
+  {
+    "id": "french-fries",
+    "name": "French Fries",
+    "aliases": ["Fries", "Finger Chips"],
+    "course": "snack",
+    "region": "American",
+    "diet": "veg"
+  },
+  {
+    "id": "fried-chicken",
+    "name": "Fried Chicken",
+    "aliases": ["Crispy Fried Chicken", "Southern Fried Chicken"],
+    "course": "main course",
+    "region": "American",
+    "diet": "non-veg"
+  },
+  {
+    "id": "chicken-wings",
+    "name": "Chicken Wings",
+    "aliases": ["Buffalo Wings", "Hot Wings"],
+    "course": "starter",
+    "region": "American",
+    "diet": "non-veg"
+  },
+  {
+    "id": "club-sandwich",
+    "name": "Club Sandwich",
+    "aliases": ["Chicken Club Sandwich"],
+    "course": "snack",
+    "region": "American",
+    "diet": "non-veg"
+  },
+  {
+    "id": "mac-and-cheese",
+    "name": "Mac and Cheese",
+    "aliases": ["Macaroni and Cheese", "Mac n Cheese"],
+    "course": "main course",
+    "region": "American",
+    "diet": "veg"
+  },
+  {
+    "id": "caesar-salad",
+    "name": "Caesar Salad",
+    "aliases": ["Chicken Caesar Salad", "Cesar Salad"],
+    "course": "starter",
+    "region": "American",
+    "diet": "non-veg"
+  },
+  {
+    "id": "pancakes",
+    "name": "Pancakes",
+    "aliases": ["Pancake", "American Pancakes", "Hotcakes"],
+    "course": "breakfast",
+    "region": "American",
+    "diet": "veg"
+  },
+  {
+    "id": "bagel",
+    "name": "Bagel",
+    "aliases": ["Bagels", "Cream Cheese Bagel"],
+    "course": "breakfast",
+    "region": "American",
+    "diet": "veg"
+  },
+  {
+    "id": "brownie",
+    "name": "Brownie",
+    "aliases": ["Chocolate Brownie", "Fudge Brownie", "Sizzling Brownie"],
+    "course": "dessert",
+    "region": "American",
+    "diet": "veg"
+  },
+  {
+    "id": "cheesecake",
+    "name": "Cheesecake",
+    "aliases": ["New York Cheesecake", "Blueberry Cheesecake"],
+    "course": "dessert",
+    "region": "American",
+    "diet": "veg"
+  },
+  {
+    "id": "donut",
+    "name": "Donut",
+    "aliases": ["Doughnut", "Donuts"],
+    "course": "dessert",
+    "region": "American",
+    "diet": "veg"
+  },
+  {
+    "id": "chocolate-chip-cookie",
+    "name": "Chocolate Chip Cookie",
+    "aliases": ["Choco Chip Cookie", "Cookies"],
+    "course": "dessert",
+    "region": "American",
+    "diet": "veg"
+  },
+  {
+    "id": "red-velvet-cake",
+    "name": "Red Velvet Cake",
+    "aliases": ["Red Velvet"],
+    "course": "dessert",
+    "region": "American",
+    "diet": "veg"
+  },
+  {
+    "id": "apple-pie",
+    "name": "Apple Pie",
+    "aliases": [],
+    "course": "dessert",
+    "region": "American",
+    "diet": "veg"
+  },
+  {
+    "id": "milkshake",
+    "name": "Milkshake",
+    "aliases": ["Thick Shake", "Chocolate Shake"],
+    "course": "drink",
+    "region": "American",
+    "diet": "veg"
+  },
+  {
+    "id": "tacos",
+    "name": "Tacos",
+    "aliases": ["Taco", "Chicken Tacos"],
+    "course": "snack",
+    "region": "Mexican",
+    "diet": "non-veg"
+  },
+  {
+    "id": "burrito",
+    "name": "Burrito",
+    "aliases": ["Chicken Burrito", "Burrito Bowl"],
+    "course": "main course",
+    "region": "Mexican",
+    "diet": "non-veg"
+  },
+  {
+    "id": "quesadilla",
+    "name": "Quesadilla",
+    "aliases": ["Cheese Quesadilla"],
+    "course": "snack",
+    "region": "Mexican",
+    "diet": "veg"
+  },
+  {
+    "id": "nachos",
+    "name": "Nachos",
+    "aliases": ["Cheese Nachos", "Loaded Nachos"],
+    "course": "snack",
+    "region": "Mexican",
+    "diet": "veg"
+  },
+  {
+    "id": "enchiladas",
+    "name": "Enchiladas",
+    "aliases": ["Enchilada"],
+    "course": "main course",
+    "region": "Mexican",
+    "diet": "non-veg"
+  },
+  {
+    "id": "churros",
+    "name": "Churros",
+    "aliases": ["Churro"],
+    "course": "dessert",
+    "region": "Mexican",
+    "diet": "veg"
+  },
+  {
+    "id": "shawarma",
+    "name": "Shawarma",
+    "aliases": ["Chicken Shawarma", "Shawarma Roll", "Shwarma", "Shawarmah"],
+    "course": "snack",
+    "region": "Middle Eastern",
+    "diet": "non-veg"
+  },
+  {
+    "id": "falafel",
+    "name": "Falafel",
+    "aliases": ["Falafel Wrap", "Felafel"],
+    "course": "snack",
+    "region": "Middle Eastern",
+    "diet": "veg"
+  },
+  {
+    "id": "hummus",
+    "name": "Hummus",
+    "aliases": ["Hummus with Pita", "Houmous"],
+    "course": "starter",
+    "region": "Middle Eastern",
+    "diet": "veg"
+  },
+  {
+    "id": "baba-ganoush",
+    "name": "Baba Ganoush",
+    "aliases": ["Baba Ghanoush", "Mutabal"],
+    "course": "starter",
+    "region": "Middle Eastern",
+    "diet": "veg"
+  },
+  {
+    "id": "mandi",
+    "name": "Mandi",
+    "aliases": ["Chicken Mandi", "Mutton Mandi"],
+    "course": "rice dish",
+    "region": "Middle Eastern",
+    "diet": "non-veg"
+  },
+  {
+    "id": "shakshuka",
+    "name": "Shakshuka",
+    "aliases": ["Shakshouka"],
+    "course": "breakfast",
+    "region": "Middle Eastern",
+    "diet": "non-veg"
+  },
+  {
+    "id": "baklava",
+    "name": "Baklava",
+    "aliases": ["Baklawa"],
+    "course": "dessert",
+    "region": "Middle Eastern",
+    "diet": "veg"
+  },
+  {
+    "id": "kunafa",
+    "name": "Kunafa",
+    "aliases": ["Kunafah", "Knafeh", "Kanafeh"],
+    "course": "dessert",
+    "region": "Middle Eastern",
+    "diet": "veg"
+  },
+  {
+    "id": "sushi",
+    "name": "Sushi",
+    "aliases": ["Sushi Roll", "Maki", "California Roll"],
+    "course": "main course",
+    "region": "Japanese",
+    "diet": "non-veg"
+  },
+  {
+    "id": "ramen",
+    "name": "Ramen",
+    "aliases": ["Chicken Ramen", "Tonkotsu Ramen"],
+    "course": "main course",
+    "region": "Japanese",
+    "diet": "non-veg"
+  },
+  {
+    "id": "tempura",
+    "name": "Tempura",
+    "aliases": ["Prawn Tempura", "Ebi Tempura"],
+    "course": "starter",
+    "region": "Japanese",
+    "diet": "non-veg"
+  },
+  {
+    "id": "gyoza",
+    "name": "Gyoza",
+    "aliases": ["Japanese Dumplings"],
+    "course": "starter",
+    "region": "Japanese",
+    "diet": "non-veg"
+  },
+  {
+    "id": "katsu-curry",
+    "name": "Katsu Curry",
+    "aliases": ["Chicken Katsu Curry"],
+    "course": "main course",
+    "region": "Japanese",
+    "diet": "non-veg"
+  },
+  {
+    "id": "teriyaki-chicken",
+    "name": "Teriyaki Chicken",
+    "aliases": ["Chicken Teriyaki"],
+    "course": "main course",
+    "region": "Japanese",
+    "diet": "non-veg"
+  },
+  {
+    "id": "mochi",
+    "name": "Mochi",
+    "aliases": [],
+    "course": "dessert",
+    "region": "Japanese",
+    "diet": "veg"
+  },
+  {
+    "id": "matcha-latte",
+    "name": "Matcha Latte",
+    "aliases": ["Matcha"],
+    "course": "drink",
+    "region": "Japanese",
+    "diet": "veg"
+  },
+  {
+    "id": "dim-sum",
+    "name": "Dim Sum",
+    "aliases": ["Dimsum", "Har Gow"],
+    "course": "starter",
+    "region": "Chinese",
+    "diet": "non-veg"
+  },
+  {
+    "id": "kung-pao-chicken",
+    "name": "Kung Pao Chicken",
+    "aliases": ["Gong Bao Chicken"],
+    "course": "main course",
+    "region": "Chinese",
+    "diet": "non-veg"
+  },
+  {
+    "id": "peking-duck",
+    "name": "Peking Duck",
+    "aliases": ["Beijing Duck"],
+    "course": "main course",
+    "region": "Chinese",
+    "diet": "non-veg"
+  },
+  {
+    "id": "wonton-soup",
+    "name": "Wonton Soup",
+    "aliases": ["Wanton Soup"],
+    "course": "soup",
+    "region": "Chinese",
+    "diet": "non-veg"
+  },
+  {
+    "id": "bao",
+    "name": "Bao",
+    "aliases": ["Bao Buns", "Gua Bao", "Steamed Bao"],
+    "course": "snack",
+    "region": "Chinese",
+    "diet": "non-veg"
+  },
+  {
+    "id": "pad-thai",
+    "name": "Pad Thai",
+    "aliases": ["Phad Thai"],
+    "course": "main course",
+    "region": "Thai",
+    "diet": "non-veg"
+  },
+  {
+    "id": "thai-green-curry",
+    "name": "Thai Green Curry",
+    "aliases": ["Green Curry"],
+    "course": "main course",
+    "region": "Thai",
+    "diet": "non-veg"
+  },
+  {
+    "id": "thai-red-curry",
+    "name": "Thai Red Curry",
+    "aliases": ["Red Curry"],
+    "course": "main course",
+    "region": "Thai",
+    "diet": "non-veg"
+  },
+  {
+    "id": "tom-yum-soup",
+    "name": "Tom Yum Soup",
+    "aliases": ["Tom Yum", "Tom Yam"],
+    "course": "soup",
+    "region": "Thai",
+    "diet": "non-veg"
+  },
+  {
+    "id": "som-tam",
+    "name": "Som Tam",
+    "aliases": ["Papaya Salad", "Raw Papaya Salad"],
+    "course": "starter",
+    "region": "Thai",
+    "diet": "veg"
+  },
+  {
+    "id": "mango-sticky-rice",
+    "name": "Mango Sticky Rice",
+    "aliases": [],
+    "course": "dessert",
+    "region": "Thai",
+    "diet": "veg"
+  },
+  {
+    "id": "kimchi",
+    "name": "Kimchi",
+    "aliases": [],
+    "course": "side dish",
+    "region": "Korean",
+    "diet": "veg"
+  },
+  {
+    "id": "bibimbap",
+    "name": "Bibimbap",
+    "aliases": [],
+    "course": "rice dish",
+    "region": "Korean",
+    "diet": "non-veg"
+  },
+  {
+    "id": "korean-fried-chicken",
+    "name": "Korean Fried Chicken",
+    "aliases": ["Yangnyeom Chicken"],
+    "course": "starter",
+    "region": "Korean",
+    "diet": "non-veg"
+  },
+  {
+    "id": "tteokbokki",
+    "name": "Tteokbokki",
+    "aliases": ["Topokki", "Ddukbokki"],
+    "course": "snack",
+    "region": "Korean",
+    "diet": "veg"
+  },
+  {
+    "id": "croissant",
+    "name": "Croissant",
+    "aliases": ["Croissants", "Butter Croissant"],
+    "course": "breakfast",
+    "region": "French",
+    "diet": "veg"
+  },
+  {
+    "id": "crepe",
+    "name": "Crepe",
+    "aliases": ["Crêpe", "Crepes", "Nutella Crepe"],
+    "course": "dessert",
+    "region": "French",
+    "diet": "veg"
+  },
+  {
+    "id": "macarons",
+    "name": "Macarons",
+    "aliases": ["Macaron", "French Macarons"],
+    "course": "dessert",
+    "region": "French",
+    "diet": "veg"
+  },
+  {
+    "id": "creme-brulee",
+    "name": "Creme Brulee",
+    "aliases": ["Crème Brûlée"],
+    "course": "dessert",
+    "region": "French",
+    "diet": "veg"
+  },
+  {
+    "id": "quiche",
+    "name": "Quiche",
+    "aliases": ["Quiche Lorraine"],
+    "course": "main course",
+    "region": "French",
+    "diet": "non-veg"
+  },
+  {
+    "id": "ratatouille",
+    "name": "Ratatouille",
+    "aliases": [],
+    "course": "main course",
+    "region": "French",
+    "diet": "veg"
+  },
+  {
+    "id": "french-toast",
+    "name": "French Toast",
+    "aliases": ["Bombay Toast", "Eggy Bread"],
+    "course": "breakfast",
+    "region": "French",
+    "diet": "non-veg"
+  },
+  {
+    "id": "fish-and-chips",
+    "name": "Fish and Chips",
+    "aliases": ["Fish n Chips", "Fish & Chips"],
+    "course": "main course",
+    "region": "British",
+    "diet": "non-veg"
+  },
+  {
+    "id": "english-breakfast",
+    "name": "English Breakfast",
+    "aliases": ["Full English", "Full English Breakfast"],
+    "course": "breakfast",
+    "region": "British",
+    "diet": "non-veg"
+  },
+  {
+    "id": "omelette",
+    "name": "Omelette",
+    "aliases": ["Omelet", "Masala Omelette", "Cheese Omelette"],
+    "course": "breakfast",
+    "region": "Continental",
+    "diet": "non-veg"
+  },
+  {
+    "id": "waffles",
+    "name": "Waffles",
+    "aliases": ["Waffle", "Belgian Waffle"],
+    "course": "dessert",
+    "region": "Continental",
+    "diet": "veg"
+  },
+  {
+    "id": "greek-salad",
+    "name": "Greek Salad",
+    "aliases": [],
+    "course": "starter",
+    "region": "Continental",
+    "diet": "veg"
+  },
+  {
+    "id": "grilled-chicken-steak",
+    "name": "Grilled Chicken Steak",
+    "aliases": ["Chicken Steak", "Grilled Chicken"],
+    "course": "main course",
+    "region": "Continental",
+    "diet": "non-veg"
+  },
+  {
+    "id": "mushroom-soup",
+    "name": "Mushroom Soup",
+    "aliases": ["Cream of Mushroom Soup"],
+    "course": "soup",
+    "region": "Continental",
+    "diet": "veg"
+  },
+  {
+    "id": "tomato-soup",
+    "name": "Tomato Soup",
+    "aliases": ["Cream of Tomato Soup"],
+    "course": "soup",
+    "region": "Continental",
+    "diet": "veg"
+  },
+  {
+    "id": "black-forest-cake",
+    "name": "Black Forest Cake",
+    "aliases": ["Black Forest", "Blackforest Cake"],
+    "course": "dessert",
+    "region": "Continental",
+    "diet": "veg"
+  },
+  {
+    "id": "hot-chocolate",
+    "name": "Hot Chocolate",
+    "aliases": ["Hot Cocoa"],
+    "course": "drink",
+    "region": "Continental",
+    "diet": "veg"
+  },
+  {
+    "id": "cold-coffee",
+    "name": "Cold Coffee",
+    "aliases": ["Iced Coffee", "Frappe"],
+    "course": "drink",
+    "region": "Continental",
+    "diet": "veg"
+  },
+  {
+    "id": "avocado-toast",
+    "name": "Avocado Toast",
+    "aliases": ["Avo Toast"],
+    "course": "breakfast",
+    "region": "Continental",
+    "diet": "veg"
+  }
+]

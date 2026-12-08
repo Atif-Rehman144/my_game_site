@@ -1,0 +1,902 @@
+[
+  {
+    "dish": "pav-bhaji",
+    "clues": [
+      "Potatoes, tomatoes and onions.",
+      "Then: green peas, capsicum, cauliflower, plenty of butter and a special red spice blend.",
+      "Boil the vegetables until soft, then drain them.",
+      "Mash everything together on a wide, flat griddle with butter and spices until thick and glossy.",
+      "Finish with a squeeze of lime, chopped raw onion, coriander and one more knob of butter.",
+      "Served with soft buns toasted in butter on the same griddle; a Mumbai beach-side favourite."
+    ],
+    "serving": "1 plate, with 2 buttered buns",
+    "deliveryPrice": 180,
+    "homeCost": 40,
+    "funFact": "It is said to have started in the 1850s as a fast, filling late meal for Mumbai's textile-mill workers."
+  },
+  {
+    "dish": "butter-chicken",
+    "clues": [
+      "Tomatoes, curd and boneless meat.",
+      "Then: ginger-garlic paste, Kashmiri chilli, cashews, fresh cream, kasuri methi and a spoon of honey or sugar.",
+      "Marinate the pieces in curd, chilli and spices, then roast them in a tandoor until lightly charred.",
+      "Simmer tomatoes and cashews, then blend and strain into a silky, smooth, mildly sweet gravy.",
+      "Add the roasted pieces and finish with a swirl of fresh cream and crushed kasuri methi.",
+      "Delhi's most famous restaurant murgh curry, credited to Moti Mahal; eaten with naan or jeera rice."
+    ],
+    "serving": "1 portion of curry (about 350 g), no bread or rice",
+    "deliveryPrice": 380,
+    "homeCost": 110,
+    "funFact": "Who invented it is the subject of a Delhi High Court case between the families behind the Moti Mahal and Daryaganj restaurants."
+  },
+  {
+    "dish": "masala-dosa",
+    "clues": [
+      "Rice, urad dal and potatoes.",
+      "Then: onions, mustard seeds, curry leaves, turmeric, green chillies and a few fenugreek seeds.",
+      "Soak rice and dal, grind them to a batter and leave it overnight to ferment.",
+      "Spread a ladle of batter into a thin, wide circle on a hot iron griddle until crisp and golden.",
+      "Fill with a yellow potato-onion mash tempered with mustard seeds, then fold it over.",
+      "Served with sambar and coconut chutney; a classic Udupi restaurant breakfast across India."
+    ],
+    "serving": "1 dosa with sambar and chutney",
+    "deliveryPrice": 140,
+    "homeCost": 25,
+    "funFact": "It is often traced to Udupi in Karnataka, where temple-town cooks are said to have first stuffed it with spiced potato."
+  },
+  {
+    "dish": "margherita-pizza",
+    "clues": [
+      "Flour, yeast and water.",
+      "Then: crushed tomatoes, mozzarella, fresh basil, olive oil and a pinch of salt.",
+      "Knead a soft dough and let it rise for a few hours.",
+      "Stretch it into a thin round, spread sauce and cheese, and bake in a very hot oven until blistered.",
+      "Finish with fresh basil leaves and a drizzle of olive oil.",
+      "The plainest classic on every Italian menu, red, white and green like Italy's flag; cut into wedges."
+    ],
+    "serving": "1 regular (7-inch) pizza",
+    "deliveryPrice": 260,
+    "homeCost": 70,
+    "funFact": "Legend says it was named for Queen Margherita of Italy in 1889, though historians doubt the story."
+  },
+  {
+    "dish": "rasgulla",
+    "clues": [
+      "Milk, lemon juice and sugar.",
+      "Then: water, a little semolina or maida, and a dash of rose water or cardamom.",
+      "Curdle boiling milk with lemon juice and hang the chhena in muslin to drain.",
+      "Knead the chhena until silky, shape small balls and boil them in thin sugar syrup until they puff up.",
+      "Let them cool and soak in the syrup so they turn spongy and juicy.",
+      "Served chilled in syrup, white and spongy; Bengal and Odisha both claim it as their own."
+    ],
+    "serving": "2 pieces",
+    "deliveryPrice": 80,
+    "homeCost": 20,
+    "funFact": "West Bengal and Odisha both won GI tags for their own versions, Bengal in 2017 and Odisha in 2019."
+  },
+  {
+    "dish": "chole-bhature",
+    "clues": [
+      "Chickpeas, onions and tomatoes.",
+      "Then: maida, curd, a tea bag, dried pomegranate seeds, amchur and a dark, tangy spice mix.",
+      "Soak chickpeas overnight, then pressure-cook them with a tea bag for a deep, dark colour.",
+      "Knead maida with curd, let it rest and rise, then deep-fry flat discs until they balloon up.",
+      "Simmer the chickpeas in a tangy onion-tomato gravy; top with raw onion, green chilli and ginger strips.",
+      "Served with giant puffed breads, pickle and onion rings; a heavy Punjabi breakfast loved in Delhi."
+    ],
+    "serving": "1 plate: 2 fried breads with chickpea curry",
+    "deliveryPrice": 180,
+    "homeCost": 35,
+    "funFact": "Delhi's Sita Ram Diwan Chand in Paharganj, started by a family who came after Partition, has served it since the 1950s."
+  },
+  {
+    "dish": "vada-pav",
+    "clues": [
+      "Potatoes, besan and garlic.",
+      "Then: green chillies, ginger, mustard seeds, curry leaves, turmeric and a dry red garlic chutney.",
+      "Boil and mash potatoes, then temper them with mustard seeds, curry leaves, ginger and chilli.",
+      "Shape into balls, dip in besan batter and deep-fry until golden and crisp.",
+      "Slather soft buns with green chutney and dry red garlic chutney; add a fried green chilli on the side.",
+      "A spiced potato fritter stuffed in a soft bun; Mumbai's cheap street meal, sold near every local station."
+    ],
+    "serving": "1 piece, with chutneys",
+    "deliveryPrice": 50,
+    "homeCost": 10,
+    "funFact": "It is often credited to Ashok Vaidya, who is said to have started selling it outside Dadar station in 1966."
+  },
+  {
+    "dish": "chicken-biryani",
+    "clues": [
+      "Basmati rice, bone-in meat and curd.",
+      "Then: fried onions, mint, coriander, saffron milk, ghee, whole spices and green chillies.",
+      "Marinate raw bone-in pieces overnight in curd, fried onions, mint and spices.",
+      "Layer the raw meat with half-cooked rice, seal the pot with dough and slow-cook on dum.",
+      "Break the seal at the table, fluff gently and scatter more fried onions and mint.",
+      "A Nizam-era Hyderabad favourite, served with mirchi ka salan and onion raita."
+    ],
+    "serving": "1 full plate with raita and salan",
+    "deliveryPrice": 320,
+    "homeCost": 90,
+    "funFact": "Swiggy's annual year-end reports have named biryani India's most-ordered dish year after year."
+  },
+  {
+    "dish": "chicken-momos",
+    "clues": [
+      "Maida, minced meat and onions.",
+      "Then: garlic, ginger, spring onions, coriander, soy sauce and a little oil.",
+      "Knead a stiff maida-and-water dough and roll it into small, thin circles.",
+      "Fill each with spiced mince, pleat the edges shut and steam in a bamboo or metal steamer.",
+      "Serve piping hot from the steamer with a fiery red tomato-garlic-chilli dip.",
+      "Tibetan-Nepali dumplings, sold steaming from street carts from Darjeeling to Delhi."
+    ],
+    "serving": "1 plate of 6, with red chutney",
+    "deliveryPrice": 150,
+    "homeCost": 35,
+    "funFact": "The name is said to come from the Chinese word momo, which in northern China means a plain steamed bun."
+  },
+  {
+    "dish": "gulab-jamun",
+    "clues": [
+      "Khoya, maida and sugar.",
+      "Then: a pinch of baking soda, ghee, cardamom, rose water and saffron.",
+      "Knead khoya with a little maida and soda into a smooth, crack-free dough.",
+      "Shape small balls and deep-fry them slowly in ghee on low heat until evenly dark brown.",
+      "Drop the hot balls into warm cardamom-rose sugar syrup and let them soak for hours.",
+      "Served warm, dark brown and dripping syrup; the standard sweet at Indian weddings and Diwali."
+    ],
+    "serving": "2 pieces",
+    "deliveryPrice": 90,
+    "homeCost": 20,
+    "funFact": "Its name joins Persian gul-ab (rose water) with jamun, a dark purple fruit it resembles in size and colour."
+  },
+  {
+    "dish": "dhokla",
+    "clues": [
+      "Besan, lemon juice and sugar.",
+      "Then: ginger-chilli paste, turmeric, Eno fruit salt, oil, mustard seeds, curry leaves and green chillies.",
+      "Whisk besan with water, sugar, lemon juice and ginger-chilli paste into a smooth batter.",
+      "Stir in fruit salt so it froths, then steam it in a greased tray until spongy and risen.",
+      "Pour over a sizzling tempering of mustard seeds, curry leaves and chillies; top with coconut and coriander.",
+      "Cut into soft, spongy yellow squares; Gujarat's favourite teatime snack with green chutney."
+    ],
+    "serving": "1 plate (about 8 pieces)",
+    "deliveryPrice": 100,
+    "homeCost": 20,
+    "funFact": "Strictly, the besan version is called khaman; traditional dhokla is made from a fermented rice and dal batter."
+  },
+  {
+    "dish": "shawarma",
+    "clues": [
+      "Thigh meat, garlic and curd.",
+      "Then: lemon juice, cumin, paprika, cinnamon, pickled cucumber, lettuce and thin Arabic flatbread.",
+      "Marinate thin slices of thigh meat overnight in curd, garlic, lemon and warm spices.",
+      "Stack the slices on a vertical rotating spit and roast slowly, shaving off the crisp outer layer.",
+      "Toss the shavings with toum, a whipped garlic sauce, and a few pickles.",
+      "Wrapped in thin flatbread and toasted; the Lebanese-style late-night favourite of Indian cities."
+    ],
+    "serving": "1 wrap",
+    "deliveryPrice": 150,
+    "homeCost": 45,
+    "funFact": "It is a cousin of the Turkish doner kebab; the name is said to come from the Turkish cevirme, meaning turning."
+  },
+  {
+    "dish": "idli",
+    "clues": [
+      "Parboiled rice, urad dal and water.",
+      "Then: a few fenugreek seeds, a little poha, salt and oil to grease the moulds.",
+      "Soak rice and dal separately, grind to a thick batter and ferment it overnight.",
+      "Pour the batter into round, dimpled moulds and steam for about ten minutes until fluffy.",
+      "Pop them out of the moulds while warm; some add a dab of ghee and spicy podi.",
+      "Soft white steamed cakes, served with sambar and coconut chutney; a South Indian breakfast staple."
+    ],
+    "serving": "2 pieces with sambar and chutney",
+    "deliveryPrice": 90,
+    "homeCost": 15,
+    "funFact": "Food historian K.T. Achaya suggested it may have come from Indonesia's steamed kedli, but its origin is debated."
+  },
+  {
+    "dish": "rajma-chawal",
+    "clues": [
+      "Dried beans, onions and tomatoes.",
+      "Then: ginger, garlic, green chillies, cumin, garam masala, ghee and long-grain basmati rice.",
+      "Soak the dark red beans overnight, then pressure-cook them until creamy and soft.",
+      "Simmer them slowly in a thick onion-tomato masala, mashing a few so the gravy turns creamy.",
+      "Finish with a spoon of ghee, chopped coriander and a pinch of kasuri methi.",
+      "Ladled over steamed white rice; the Sunday lunch comfort meal of Punjabi and Delhi homes."
+    ],
+    "serving": "1 bowl of curry with rice",
+    "deliveryPrice": 190,
+    "homeCost": 35,
+    "funFact": "Kidney beans are native to Central and South America and are thought to have reached India only after the 1500s."
+  },
+  {
+    "dish": "macher-jhol",
+    "clues": [
+      "Freshwater fish, potatoes and turmeric.",
+      "Then: mustard oil, kalonji, cumin, ginger paste, tomatoes, green chillies and coriander.",
+      "Rub fish steaks with salt and turmeric and shallow-fry them in mustard oil.",
+      "Temper the oil with kalonji, fry potato wedges, then simmer them in a thin cumin-ginger gravy.",
+      "Slip the fried fish back in, simmer briefly and finish with slit green chillies and coriander.",
+      "A thin, homely curry of rohu or katla eaten with steamed rice; everyday lunch in Kolkata homes."
+    ],
+    "serving": "1 portion of fish curry with rice",
+    "deliveryPrice": 300,
+    "homeCost": 90,
+    "funFact": "A popular Bengali saying, maachhe bhaate Bangali, means that fish and rice are what make a Bengali."
+  },
+  {
+    "dish": "paneer-tikka",
+    "clues": [
+      "Curd, capsicum and onions.",
+      "Then: thick cubes of fresh cottage cheese, besan, ginger-garlic paste, Kashmiri chilli and mustard oil.",
+      "Coat the cubes in a thick, spiced hung-curd marinade and rest them for an hour.",
+      "Thread onto skewers with onion and capsicum and char them in a tandoor or very hot oven.",
+      "Brush with melted butter, sprinkle chaat masala and squeeze lemon on top.",
+      "The vegetarian's go-to starter at North Indian restaurants, served on skewers with mint chutney."
+    ],
+    "serving": "1 starter portion (about 8 pieces)",
+    "deliveryPrice": 300,
+    "homeCost": 90,
+    "funFact": "Tikka simply means small pieces or bits, from a Persian and Turkish word for a piece."
+  },
+  {
+    "dish": "pani-puri",
+    "clues": [
+      "Semolina, boiled potatoes and tamarind.",
+      "Then: mint, coriander, green chillies, black salt, roasted cumin, boondi and sweet date chutney.",
+      "Knead a semolina dough, roll tiny thin circles and deep-fry them until they puff into hollow balls.",
+      "Crack a hole in each crisp shell, stuff with potato and fill with chilled, spicy mint water.",
+      "Add a little sweet tamarind chutney and a pinch of boondi, then eat each one in a single bite.",
+      "A street vendor hands them over one at a time into your leaf bowl until you say stop."
+    ],
+    "serving": "1 plate of 6",
+    "deliveryPrice": 70,
+    "homeCost": 15,
+    "funFact": "It has many names: golgappa in Delhi, puchka in Kolkata, gupchup in Odisha and pani puri in Mumbai."
+  },
+  {
+    "dish": "pad-thai",
+    "clues": [
+      "Rice noodles, eggs and tofu.",
+      "Then: prawns, bean sprouts, garlic chives, tamarind paste, fish sauce, palm sugar and peanuts.",
+      "Soak flat rice noodles in warm water until just soft.",
+      "Stir-fry everything fast in a smoking wok, tossing the noodles in a sweet-sour tamarind sauce.",
+      "Top with crushed peanuts, raw bean sprouts, chilli flakes and a lime wedge.",
+      "Bangkok's most famous street noodle, now on every pan-Asian menu in Indian cities."
+    ],
+    "serving": "1 plate",
+    "deliveryPrice": 380,
+    "homeCost": 90,
+    "funFact": "It is said to have been promoted as a national dish by Prime Minister Phibunsongkhram's government around the 1940s."
+  },
+  {
+    "dish": "filter-coffee",
+    "clues": [
+      "Milk, sugar and chicory.",
+      "Then: dark-roasted Arabica and Robusta beans, ground fine, and boiling water.",
+      "Pack the ground powder into the top chamber of a two-part steel brewer and pour boiling water over.",
+      "Let it drip slowly for about 15 minutes into a thick, strong decoction below.",
+      "Mix the decoction with hot frothy milk and sugar, then pour it back and forth to raise a froth.",
+      "Served in a steel tumbler and davara; the morning ritual of Tamil and Kannada homes."
+    ],
+    "serving": "1 tumbler",
+    "deliveryPrice": 60,
+    "homeCost": 10,
+    "funFact": "Legend says the Sufi saint Baba Budan smuggled seven beans from Yemen to Karnataka's Chikmagalur hills in the 1600s."
+  },
+  {
+    "dish": "aloo-paratha",
+    "clues": [
+      "Whole wheat flour, potatoes and green chillies.",
+      "Then: onion, coriander, ajwain, amchur, red chilli powder, salt and plenty of ghee.",
+      "Boil, peel and mash the potatoes with chillies, coriander and spices into a dry filling.",
+      "Stuff a ball of filling into wheat dough, seal it and roll it out gently into a flat round.",
+      "Roast on a hot tawa with ghee until golden-brown spots appear on both sides.",
+      "A Punjabi breakfast served hot with curd, pickle and a cube of white makhan on top."
+    ],
+    "serving": "2 parathas with curd and pickle",
+    "deliveryPrice": 130,
+    "homeCost": 25,
+    "funFact": "Delhi's Paranthe Wali Gali in Chandni Chowk is said to have been frying stuffed flatbreads since the 1870s."
+  },
+  {
+    "dish": "gobi-manchurian",
+    "clues": [
+      "Cauliflower, maida and cornflour.",
+      "Then: ginger, garlic, green chillies, capsicum, spring onions, soy sauce and red chilli sauce.",
+      "Cut into small florets, blanch briefly, then coat in a thin, spiced flour batter.",
+      "Deep-fry until crisp, then toss in a smoking-hot wok with a tangy soy-chilli sauce.",
+      "Finish with spring onion greens; keep it dry, or add a cornflour slurry for a gravy version.",
+      "The veg star of every Indo-Chinese menu and street cart, often ordered with fried rice or hakka noodles."
+    ],
+    "serving": "1 starter portion",
+    "deliveryPrice": 220,
+    "homeCost": 40,
+    "funFact": "The original Manchurian is often credited to chef Nelson Wang, who is said to have improvised a chicken version at Mumbai's CCI club in 1975."
+  },
+  {
+    "dish": "modak",
+    "clues": [
+      "Rice flour, grated coconut and jaggery.",
+      "Then: cardamom powder, a little ghee, salt and sometimes poppy seeds or nutmeg.",
+      "Cook fresh coconut with jaggery and cardamom into a sticky, sweet filling.",
+      "Knead a hot rice-flour dough, shape little cups, fill them, pleat the tops into a point and steam.",
+      "Drizzle with warm ghee just before serving.",
+      "Offered to Lord Ganesha during Ganesh Chaturthi in Maharashtra; said to be his favourite sweet."
+    ],
+    "serving": "4 pieces",
+    "deliveryPrice": 160,
+    "homeCost": 40,
+    "funFact": "Ganesha is often shown holding one, and many families traditionally offer 21 of them during Ganesh Chaturthi."
+  },
+  {
+    "dish": "kathi-roll",
+    "clues": [
+      "Maida, eggs and boneless chicken.",
+      "Then: onions, green chillies, lime, curd, ginger-garlic paste, chaat masala and a dash of chilli sauce.",
+      "Marinate the meat in curd and spices, then grill on skewers or sear until lightly charred.",
+      "Fry a flaky paratha on a griddle, crack an egg over it and flip so the egg sticks to one side.",
+      "Pile the meat on the egg side with sliced onion, chillies, lime and chaat masala, then wrap it tight.",
+      "A Kolkata street-stall classic, handed over in a paper wrapper to eat on the go."
+    ],
+    "serving": "1 roll",
+    "deliveryPrice": 160,
+    "homeCost": 45,
+    "funFact": "Kolkata's Nizam's restaurant is often credited with inventing it, wrapping kebabs in paratha so customers could eat without cutlery."
+  },
+  {
+    "dish": "medu-vada",
+    "clues": [
+      "Urad dal, green chillies and ginger.",
+      "Then: curry leaves, crushed black pepper, chopped onion, small coconut bits and salt.",
+      "Soak the dal for a few hours, then grind with very little water into a thick, fluffy batter.",
+      "With wet hands, shape the batter into a ring with a hole in the centre and slide it into hot oil.",
+      "Deep-fry until golden and crisp outside, soft and spongy inside.",
+      "A South Indian breakfast staple, served hot with sambar and coconut chutney, often next to idli."
+    ],
+    "serving": "2 pieces with sambar and chutney",
+    "deliveryPrice": 90,
+    "homeCost": 15,
+    "funFact": "The hole in the middle helps it cook evenly, so the thick centre turns soft while the outside crisps up."
+  },
+  {
+    "dish": "tacos",
+    "clues": [
+      "Corn tortillas, chicken and onions.",
+      "Then: tomatoes, coriander, lime, jalapenos, cumin, chilli powder, lettuce, cheese and sour cream.",
+      "Marinate the chicken in lime, garlic and spices, then sear it hot and shred or dice it.",
+      "Warm small tortillas on a dry griddle until soft, then fold each into a U shape around the filling.",
+      "Top with fresh tomato salsa, chopped onion, coriander, a squeeze of lime and a drizzle of sour cream.",
+      "Mexican street food eaten by hand, usually three to a plate; Tuesday is their famous day."
+    ],
+    "serving": "3 tacos",
+    "deliveryPrice": 300,
+    "homeCost": 70,
+    "funFact": "One theory links the word taco to paper-wrapped explosive charges that 18th-century Mexican silver miners used."
+  },
+  {
+    "dish": "dal-makhani",
+    "clues": [
+      "Whole black urad, red kidney beans and tomatoes.",
+      "Then: ginger, garlic, plenty of butter, fresh cream, Kashmiri chilli, garam masala and kasuri methi.",
+      "Soak the lentils and beans overnight, then pressure-cook until completely soft.",
+      "Simmer for hours on a low flame with tomato puree and butter, mashing lightly until thick and creamy.",
+      "Finish with a swirl of cream, a knob of butter and crushed kasuri methi; some add a smoky coal.",
+      "The rich Punjabi black lentil dish on every North Indian menu, eaten with naan or jeera rice."
+    ],
+    "serving": "1 bowl (about 350 g), no bread or rice",
+    "deliveryPrice": 260,
+    "homeCost": 45,
+    "funFact": "It is often credited to Kundan Lal Gujral's Moti Mahal team in Delhi, the same kitchen said to have popularised butter chicken."
+  },
+  {
+    "dish": "poha",
+    "clues": [
+      "Flattened rice, onions and potatoes.",
+      "Then: mustard seeds, curry leaves, green chillies, turmeric, peanuts, a pinch of sugar and lime.",
+      "Rinse the flattened rice briefly in a sieve and let it soften; never soak it or it turns mushy.",
+      "Temper mustard seeds, peanuts and curry leaves, saute onion and potato, then fold in the rice with turmeric.",
+      "Cover and steam for two minutes, then finish with lime juice, coriander and grated coconut.",
+      "A quick yellow breakfast across Maharashtra and Indore, topped with sev and eaten with hot tea."
+    ],
+    "serving": "1 plate",
+    "deliveryPrice": 80,
+    "homeCost": 12,
+    "funFact": "In Indore it is famously sprinkled with sev and a tangy jeeravan masala, and often eaten with hot jalebi."
+  },
+  {
+    "dish": "litti-chokha",
+    "clues": [
+      "Wheat flour, sattu and brinjal.",
+      "Then: potatoes, tomatoes, garlic, green chillies, ajwain, mustard oil, lime, pickle masala and ghee.",
+      "Mix sattu with mustard oil, garlic, ginger, chillies, ajwain, lime and pickle masala into a spicy filling.",
+      "Stuff balls of dough with it and roast them over coals or cow-dung cake fire until charred.",
+      "Crack them open, dunk in hot ghee, and mash fire-roasted brinjal, tomato and potato with mustard oil.",
+      "The rustic signature meal of Bihar and eastern UP, served with the smoky vegetable mash on the side."
+    ],
+    "serving": "1 plate: 2 littis with chokha",
+    "deliveryPrice": 140,
+    "homeCost": 25,
+    "funFact": "Because it keeps well without spoiling, it is said to have been a travel food for fighters during the 1857 revolt."
+  },
+  {
+    "dish": "chicken-65",
+    "clues": [
+      "Boneless bird pieces, curd and red chilli powder.",
+      "Then: ginger-garlic paste, cornflour, rice flour, egg, curry leaves, green chillies and lime.",
+      "Marinate bite-sized pieces in curd, chilli, ginger-garlic, egg and flour for at least an hour.",
+      "Deep-fry until crisp and fiery red, then toss in a quick tempering of curry leaves, green chillies and garlic.",
+      "Squeeze over lime and scatter fried curry leaves and sliced onion on top.",
+      "A spicy deep-fried starter from Chennai, named after a number; a favourite bar snack all over India."
+    ],
+    "serving": "1 starter portion",
+    "deliveryPrice": 280,
+    "homeCost": 80,
+    "funFact": "It is often credited to Chennai's Buhari Hotel in 1965, though many rival stories explain the number in its name."
+  },
+  {
+    "dish": "brownie",
+    "clues": [
+      "Dark chocolate, butter and sugar.",
+      "Then: eggs, a little flour, cocoa powder, vanilla, a pinch of salt and chopped walnuts.",
+      "Melt the chocolate and butter together, then whisk in the sugar and eggs until glossy.",
+      "Fold in just a little flour so it stays dense and fudgy, then bake in a square tin until barely set.",
+      "Cool, then cut into squares with a crackly, shiny top.",
+      "An American bakery square; Indian cafes serve it warm on a sizzling plate with vanilla ice cream."
+    ],
+    "serving": "1 piece",
+    "deliveryPrice": 120,
+    "homeCost": 30,
+    "funFact": "An early version is often credited to Chicago's Palmer House hotel, made for the 1893 World's Columbian Exposition."
+  },
+  {
+    "dish": "samosa",
+    "clues": [
+      "Maida, potatoes and green peas.",
+      "Then: ajwain, ghee, ginger, green chillies, cumin, coriander seeds, amchur and garam masala.",
+      "Knead a stiff dough with ajwain and ghee, and cook spiced mashed potatoes and peas for the filling.",
+      "Shape half-moons of dough into cones, stuff and seal, then fry slowly in medium-hot oil until blistered.",
+      "Drain and serve hot with tangy tamarind and green chutneys.",
+      "India's favourite triangular tea-time snack, sold at every halwai shop and railway station."
+    ],
+    "serving": "2 pieces with chutney",
+    "deliveryPrice": 60,
+    "homeCost": 12,
+    "funFact": "It reached India from Central and West Asia with minced-meat fillings; potatoes came only after the Portuguese brought them."
+  },
+  {
+    "dish": "goan-fish-curry",
+    "clues": [
+      "Seer slices, grated coconut and tamarind.",
+      "Then: Kashmiri red chillies, coriander seeds, cumin, turmeric, garlic, ginger, onion and kokum.",
+      "Rub the slices with salt and turmeric, and grind coconut with red chillies, spices and tamarind to a paste.",
+      "Simmer the bright orange coconut masala, then slide in the seafood and poach gently for just a few minutes.",
+      "Finish with slit green chillies and an extra piece of kokum for tang; swirl the pan instead of stirring.",
+      "The everyday lunch of India's smallest state, eaten with boiled red rice at homes and beach shacks."
+    ],
+    "serving": "1 portion of curry with rice",
+    "deliveryPrice": 350,
+    "homeCost": 110,
+    "funFact": "Locals call the meal xitt codi, Konkani for rice and curry, and many Goans eat it for lunch almost every day."
+  },
+  {
+    "dish": "thukpa",
+    "clues": [
+      "Wheat noodles, chicken and stock.",
+      "Then: onions, tomatoes, garlic, ginger, carrots, cabbage, spring onions, green chillies and soy sauce.",
+      "Simmer bones with ginger and garlic for a clear, light broth; boil the noodles separately.",
+      "Saute garlic, onion, tomato, meat and vegetables, then pour in the hot broth and simmer briefly.",
+      "Ladle the broth over the noodles in a deep bowl; top with spring onions, coriander and chilli.",
+      "A hearty Tibetan noodle soup eaten on cold evenings in Sikkim, Ladakh, Darjeeling and the Northeast."
+    ],
+    "serving": "1 bowl",
+    "deliveryPrice": 200,
+    "homeCost": 45,
+    "funFact": "In Tibetan the word simply means noodle soup, and variants include thenthuk, made with hand-pulled flat noodles."
+  },
+  {
+    "dish": "palak-paneer",
+    "clues": [
+      "Spinach, onions and tomatoes.",
+      "Then: cubes of fresh cottage cheese, ginger, garlic, green chillies, cumin, garam masala and cream.",
+      "Blanch the leaves for a minute, plunge them into ice water to keep them green, then puree.",
+      "Cook an onion-tomato masala, stir in the green puree, simmer briefly and add soft cheese cubes.",
+      "Finish with a swirl of fresh cream and a sizzling garlic and red chilli tadka.",
+      "The classic bright green North Indian restaurant curry, ordered with butter naan or roti."
+    ],
+    "serving": "1 portion of curry, no bread or rice",
+    "deliveryPrice": 280,
+    "homeCost": 70,
+    "funFact": "Paneer is an acid-set cheese that doesn't melt, which is why the cubes keep their shape in the hot gravy."
+  },
+  {
+    "dish": "upma",
+    "clues": [
+      "Semolina, onions and green chillies.",
+      "Then: mustard seeds, urad dal, chana dal, curry leaves, ginger, cashews, ghee, carrots and peas.",
+      "Dry-roast the semolina until fragrant without letting it colour, then set it aside.",
+      "Temper the seeds, lentils and curry leaves, saute onion, add boiling water, then stir in the semolina.",
+      "Cover and steam for a few minutes, then finish with ghee, lemon juice and coriander.",
+      "A quick savoury South Indian breakfast with coconut chutney; Bengaluru pairs it with sweet kesari bath."
+    ],
+    "serving": "1 plate",
+    "deliveryPrice": 90,
+    "homeCost": 15,
+    "funFact": "Its name is often traced to the Tamil words uppu (salt) and maavu (flour), roughly meaning salted flour."
+  },
+  {
+    "dish": "sushi",
+    "clues": [
+      "Short-grain rice, seaweed sheets and raw fish.",
+      "Then: rice vinegar, sugar, salt, cucumber, avocado, sesame seeds, soy sauce, wasabi and pickled ginger.",
+      "Cook the rice, then fold in seasoned vinegar while fanning it cool so it turns glossy and sticky.",
+      "Spread rice on seaweed over a bamboo mat, lay fish and cucumber in a line, and roll it up tight.",
+      "Slice into eight neat rounds with a wet, very sharp knife.",
+      "A Japanese favourite eaten with chopsticks, soy sauce, wasabi and pink pickled ginger."
+    ],
+    "serving": "1 roll (8 pieces)",
+    "deliveryPrice": 500,
+    "homeCost": 180,
+    "funFact": "It is thought to have begun as a way of preserving fish in fermented rice, and the rice was originally thrown away."
+  },
+  {
+    "dish": "mishti-doi",
+    "clues": [
+      "Full-cream milk, sugar and curd.",
+      "Then: date-palm jaggery (nolen gur) in winter, and sometimes a pinch of cardamom.",
+      "Boil the milk and reduce it slowly until thick and creamy.",
+      "Caramelise the sugar, stir it into the warm milk, add a spoon of starter and set it in clay pots overnight.",
+      "Chill once set; it should be thick enough to hold a spoon upright.",
+      "The caramel-coloured set dessert of Bengal, sold in little clay pots at every Kolkata sweet shop."
+    ],
+    "serving": "1 clay cup (about 100 g)",
+    "deliveryPrice": 80,
+    "homeCost": 20,
+    "funFact": "The unglazed clay pot matters: it soaks up extra moisture as the milk sets, helping the dessert turn thick and creamy."
+  },
+  {
+    "dish": "misal-pav",
+    "clues": [
+      "Sprouted moth beans, onions and tomatoes.",
+      "Then: dry coconut, garlic, ginger, goda or kanda-lasun masala, red chilli, lime and coriander.",
+      "Pressure-cook the sprouts lightly with turmeric so they stay whole.",
+      "Make a fiery, oily red gravy called kat or tarri from roasted coconut, onion and masala; pour it over the sprouts.",
+      "Top with crunchy farsan, chopped raw onion, coriander and a squeeze of lime.",
+      "A spicy Maharashtrian favourite from Pune, Kolhapur and Nashik, eaten with soft buns."
+    ],
+    "serving": "1 plate with 2 buns",
+    "deliveryPrice": 150,
+    "homeCost": 30,
+    "funFact": "Mumbai's Aaswad restaurant is said to have won a 2015 London award for the world's tastiest vegetarian dish with its version."
+  },
+  {
+    "dish": "tandoori-chicken",
+    "clues": [
+      "Bone-in bird pieces, hung curd and Kashmiri red chilli.",
+      "Then: ginger-garlic paste, lime juice, mustard oil, garam masala, kasuri methi, salt and chaat masala.",
+      "Cut deep slashes in the meat and rub with lime, salt and chilli for a first marinade.",
+      "Coat in a spiced curd marinade, rest for hours, then skewer and roast in a blazing-hot clay oven.",
+      "Baste with butter, roast until charred at the edges, then sprinkle with chaat masala.",
+      "Served red and smoky on the bone as a half or full bird, with mint chutney, onion rings and lemon."
+    ],
+    "serving": "1 half chicken",
+    "deliveryPrice": 350,
+    "homeCost": 110,
+    "funFact": "Its famous red colour comes from Kashmiri chilli, which adds colour without much heat; many restaurants also add food colouring."
+  },
+  {
+    "dish": "malabar-parotta",
+    "clues": [
+      "Maida, sugar and oil.",
+      "Then: salt, milk or an egg, water and plenty of ghee or oil for layering.",
+      "Knead a very soft, elastic dough, coat it in oil and rest it for a couple of hours.",
+      "Slap and swirl each ball until paper-thin, gather it into pleats and coil it into a spiral.",
+      "Flatten, cook on a hot griddle with oil, then clap and scrunch it between your palms to open the layers.",
+      "The flaky, layered bread of Kerala and Tamil Nadu, best with beef fry or spicy salna."
+    ],
+    "serving": "2 pieces",
+    "deliveryPrice": 80,
+    "homeCost": 15,
+    "funFact": "A 2020 ruling that put packaged ready-to-cook parotta in a higher GST slab than roti sparked the viral #HandsOffPorotta campaign."
+  },
+  {
+    "dish": "jalebi",
+    "clues": [
+      "Maida, curd and sugar.",
+      "Then: a little besan or cornflour, saffron or orange colour, cardamom, and ghee for frying.",
+      "Mix a smooth batter and leave it to ferment overnight until slightly sour.",
+      "Pipe the batter in tight spirals straight into hot ghee and fry until crisp.",
+      "Dunk the hot coils into warm saffron sugar syrup for a minute, then lift them out.",
+      "Served hot and dripping, often with rabdi or warm milk; a classic Sunday breakfast and festival sweet."
+    ],
+    "serving": "1 portion (about 150 g)",
+    "deliveryPrice": 80,
+    "homeCost": 20,
+    "funFact": "A similar fried sweet called zalabiya appears in a 10th-century Arabic cookbook and is widely thought to be its ancestor."
+  },
+  {
+    "dish": "spaghetti-bolognese",
+    "clues": [
+      "Minced meat, tomatoes and onions.",
+      "Then: garlic, carrot, celery, olive oil, red wine, oregano and long thin dried pasta.",
+      "Gently soften chopped onion, carrot and celery in olive oil, then brown the mince.",
+      "Add wine and tomatoes, then simmer the meat sauce slowly for an hour or more until thick and rich.",
+      "Toss with the drained pasta and finish with grated parmesan and fresh basil.",
+      "Served in Italian cafes as long thin strands under a red meat sauce; named after a city in northern Italy."
+    ],
+    "serving": "1 plate",
+    "deliveryPrice": 380,
+    "homeCost": 100,
+    "funFact": "In Bologna itself, the meat ragu is traditionally served with flat tagliatelle rather than spaghetti."
+  },
+  {
+    "dish": "rogan-josh",
+    "clues": [
+      "Mutton, curd and Kashmiri red chillies.",
+      "Then: fennel powder, dry ginger powder, cardamom, cloves, cinnamon, a pinch of asafoetida and mustard oil.",
+      "Sear the mutton pieces in hot oil with the whole spices until browned.",
+      "Simmer slowly in a whisked curd and chilli gravy until the meat is tender and the fat turns red.",
+      "Finish when a glossy red layer of oil floats on top, with a pinch of garam masala.",
+      "Served with steamed rice; a deep red mutton curry from Kashmir and a star of the wazwan feast."
+    ],
+    "serving": "1 portion of curry, no bread or rice",
+    "deliveryPrice": 420,
+    "homeCost": 140,
+    "funFact": "Its name is often said to come from Persian, with 'rogan' meaning oil or fat and 'josh' meaning heat or intensity."
+  },
+  {
+    "dish": "bisi-bele-bath",
+    "clues": [
+      "Rice, toor dal and tamarind.",
+      "Then: beans, carrot, peas, jaggery, ghee and a roasted spice powder made with dry coconut.",
+      "Pressure-cook the rice and dal together until very soft and mushy.",
+      "Stir in tamarind water, cooked vegetables and a fresh-ground masala of roasted chillies, coriander seeds and coconut.",
+      "Temper with ghee, mustard seeds, curry leaves, cashews and a pinch of asafoetida.",
+      "Served hot with crunchy boondi or potato chips; a one-pot Karnataka favourite whose name means hot lentil rice."
+    ],
+    "serving": "1 bowl",
+    "deliveryPrice": 150,
+    "homeCost": 30,
+    "funFact": "Its Kannada name roughly means 'hot lentil rice', and it is said to have been developed in the Mysore Palace kitchens."
+  },
+  {
+    "dish": "sev-puri",
+    "clues": [
+      "Potatoes, onions and tamarind.",
+      "Then: flat crisp wheat discs, green chutney, garlic chutney, chaat masala and fine fried gram-flour noodles.",
+      "Boil and dice the potatoes, and finely chop the onions.",
+      "Lay the crisp discs flat on a plate and top each with potato, onion and sweet, spicy and green chutneys.",
+      "Bury everything under a heap of thin crunchy besan strands, then add raw mango and coriander.",
+      "Eaten at once before it goes soggy; a Mumbai chaat-stall classic and a flat cousin of bhel."
+    ],
+    "serving": "1 plate of 6",
+    "deliveryPrice": 90,
+    "homeCost": 20,
+    "funFact": "Unlike pani puri, it uses flat, crisp papdi, so nothing is filled or dunked in water; it is all built on top."
+  },
+  {
+    "dish": "pancakes",
+    "clues": [
+      "Flour, eggs and milk.",
+      "Then: sugar, baking powder, a pinch of salt, melted butter and maple syrup.",
+      "Whisk into a thick, slightly lumpy batter and let it rest for a few minutes.",
+      "Ladle rounds onto a hot greased griddle and flip each one when bubbles appear on top.",
+      "Stack them high and top with a pat of butter and a generous drizzle of syrup.",
+      "Served as a fluffy American breakfast stack, often with berries, bananas or bacon."
+    ],
+    "serving": "1 stack of 3 with syrup",
+    "deliveryPrice": 250,
+    "homeCost": 45,
+    "funFact": "In the UK and Ireland, Shrove Tuesday, the day before Lent begins, is popularly known as Pancake Day."
+  },
+  {
+    "dish": "malai-kofta",
+    "clues": [
+      "Paneer, potatoes and cashews.",
+      "Then: fresh cream, tomatoes, onions, raisins, cornflour, kasuri methi and garam masala.",
+      "Mash paneer and boiled potato into a dough, and stuff small balls of it with chopped nuts and raisins.",
+      "Deep-fry the balls golden, then add them to a smooth, rich cashew-tomato gravy just before serving.",
+      "Finish with a swirl of fresh cream and a pinch of crushed kasuri methi.",
+      "Served with naan or jeera rice; a rich, mildly sweet Mughlai party dish of fried paneer dumplings."
+    ],
+    "serving": "1 portion of curry, no bread or rice",
+    "deliveryPrice": 290,
+    "homeCost": 70,
+    "funFact": "Its name loosely means 'cream balls', though in most kitchens the cream goes into the gravy rather than the dumplings."
+  },
+  {
+    "dish": "chettinad-chicken",
+    "clues": [
+      "Bone-in bird pieces, onions and tomatoes.",
+      "Then: kalpasi (stone flower), marathi mogga, fennel, black pepper, dry red chillies, coconut and curry leaves.",
+      "Dry-roast the whole spices, chillies and grated coconut, then grind them into a dark, fragrant paste.",
+      "Cook the meat in gingelly oil with onions, tomatoes and the roasted masala until thick and fiery.",
+      "Finish with a fresh handful of curry leaves and chopped coriander.",
+      "Served with parotta or rice; a peppery, fiery curry from the Karaikudi region of Tamil Nadu."
+    ],
+    "serving": "1 portion of curry, no bread or rice",
+    "deliveryPrice": 360,
+    "homeCost": 110,
+    "funFact": "The cuisine belongs to the Nattukottai Chettiars, a merchant community famed for its grand mansions around Karaikudi."
+  },
+  {
+    "dish": "puran-poli",
+    "clues": [
+      "Chana dal, jaggery and wheat flour.",
+      "Then: cardamom, nutmeg, a pinch of turmeric, a little oil and plenty of ghee.",
+      "Boil the chana dal until soft, drain it and cook it with jaggery into a thick sweet filling.",
+      "Stuff balls of soft dough with the filling and roll them out thin, like a stuffed paratha.",
+      "Roast on a hot tawa until golden spots appear, then brush generously with ghee.",
+      "Served on Holi and Gudi Padwa in Maharashtra, with ghee or a thin spiced dal called katachi amti."
+    ],
+    "serving": "2 pieces with ghee",
+    "deliveryPrice": 120,
+    "homeCost": 30,
+    "funFact": "In Karnataka and Andhra the same sweet flatbread goes by holige, obbattu or bobbatlu, and is a must for Ugadi."
+  },
+  {
+    "dish": "lassi",
+    "clues": [
+      "Curd, sugar and ice.",
+      "Then: a pinch of cardamom, a splash of rose water, a few saffron strands and thick fresh cream.",
+      "Chill thick, full-fat curd well before you start.",
+      "Churn the curd and sugar hard with a wooden churner or blender until thick and frothy.",
+      "Top with a slab of malai and a sprinkle of chopped pistachios.",
+      "Served in a tall steel glass or clay kulhad; the sweet Punjabi summer drink of every Amritsar dhaba."
+    ],
+    "serving": "1 tall glass",
+    "deliveryPrice": 110,
+    "homeCost": 25,
+    "funFact": "Lassi also comes in a salted version, often spiced with roasted cumin and black salt, which many Punjabis prefer with a heavy meal."
+  },
+  {
+    "dish": "chicken-burger",
+    "clues": [
+      "Boneless thigh meat, maida and sesame buns.",
+      "Then: buttermilk, paprika, garlic powder, black pepper, cornflakes or breadcrumbs, lettuce and mayonnaise.",
+      "Marinate the meat in spiced buttermilk for a few hours.",
+      "Dredge in seasoned flour and deep-fry until the coating is shatteringly crisp.",
+      "Toast the buns and layer with shredded lettuce, mayo and a slice of cheese.",
+      "Served with fries and a cola; the crispy fried star of every fast-food chain menu."
+    ],
+    "serving": "1 burger",
+    "deliveryPrice": 200,
+    "homeCost": 60,
+    "funFact": "McDonald's in India has never sold beef burgers, so chicken and veg patties took centre stage on its menu."
+  },
+  {
+    "dish": "appam",
+    "clues": [
+      "Rice, coconut and yeast.",
+      "Then: coconut milk, sugar, a little cooked rice, salt and coconut oil for greasing.",
+      "Grind soaked rice with coconut and cooked rice into a smooth batter, then ferment it overnight.",
+      "Pour a ladle into a small round-bottomed iron wok and swirl it so the edges go thin and lacy.",
+      "Cover and cook on one side only, until the centre is soft and spongy and the edges crisp.",
+      "Served with a mild vegetable or mutton stew in coconut milk; a Kerala breakfast and Christmas favourite."
+    ],
+    "serving": "2 appams with vegetable stew",
+    "deliveryPrice": 180,
+    "homeCost": 40,
+    "funFact": "Traditionally the batter was fermented with toddy, the fresh sap of the coconut palm, instead of yeast."
+  },
+  {
+    "dish": "gajar-ka-halwa",
+    "clues": [
+      "Carrots, milk and sugar.",
+      "Then: ghee, green cardamom, khoya, cashews, almonds and raisins.",
+      "Finely grate the red winter carrots.",
+      "Simmer the grated carrots in full-fat milk for a long time, stirring, until the milk is fully absorbed.",
+      "Add sugar and khoya, roast in ghee until glossy, then stir in cardamom and fried nuts.",
+      "Served warm in winter, sometimes with vanilla ice cream; a Punjabi wedding and Diwali favourite."
+    ],
+    "serving": "1 bowl (about 150 g)",
+    "deliveryPrice": 150,
+    "homeCost": 40,
+    "funFact": "It is best made with juicy red Delhi carrots, a winter crop, which is why it is mostly a cold-weather treat."
+  },
+  {
+    "dish": "pork-vindaloo",
+    "clues": [
+      "Fatty meat cubes, vinegar and garlic.",
+      "Then: Kashmiri red chillies, ginger, cumin, peppercorns, cinnamon, cloves, turmeric and a little jaggery.",
+      "Grind soaked dried chillies and spices with plenty of palm vinegar into a sharp red paste.",
+      "Marinate the meat in the paste overnight, then cook it slowly with onions until tender and fiery-sour.",
+      "Let it rest before serving; many Goan cooks say it tastes even better the next day.",
+      "Served with rice or sannas at Goan Catholic feasts; a tangy, fiery curry of Portuguese descent."
+    ],
+    "serving": "1 portion of curry, no bread or rice",
+    "deliveryPrice": 380,
+    "homeCost": 120,
+    "funFact": "Its name comes from the Portuguese dish 'carne de vinha d'alhos', meat marinated in wine and garlic."
+  },
+  {
+    "dish": "ramen",
+    "clues": [
+      "Bones, wheat noodles and soy sauce.",
+      "Then: miso or salt seasoning, ginger, garlic, spring onions, nori, sesame oil and eggs.",
+      "Boil pork or chicken bones for many hours to make a rich, cloudy broth.",
+      "Marinate soft-boiled eggs in soy and slice slow-braised pork belly, called chashu.",
+      "Pour hot broth over springy noodles and top with the egg, chashu, nori and spring onions.",
+      "Served in a deep bowl and slurped loudly with chopsticks; Japan's beloved noodle soup."
+    ],
+    "serving": "1 bowl",
+    "deliveryPrice": 450,
+    "homeCost": 120,
+    "funFact": "Instant ramen was invented by Momofuku Ando in Japan in 1958, and there are now museums dedicated to it."
+  },
+  {
+    "dish": "kheer",
+    "clues": [
+      "Rice, milk and sugar.",
+      "Then: green cardamom, saffron, almonds, pistachios, raisins and a little ghee.",
+      "Wash and soak a small handful of short-grain rice.",
+      "Simmer the rice in full-fat milk on low heat, stirring often, until thick and creamy.",
+      "Add sugar and cardamom at the end, then garnish with slivered nuts and saffron.",
+      "Served warm or chilled at festivals, pujas and weddings; North India's classic rice pudding."
+    ],
+    "serving": "1 bowl (about 150 g)",
+    "deliveryPrice": 120,
+    "homeCost": 25,
+    "funFact": "Its name is believed to come from the Sanskrit word 'ksheer', meaning milk."
+  },
+  {
+    "dish": "mysore-pak",
+    "clues": [
+      "Besan, sugar and ghee.",
+      "Then: lots more hot ghee, a little oil, water for the syrup and an optional pinch of cardamom.",
+      "Boil sugar and water to a one-string syrup.",
+      "Whisk the besan into the syrup, then keep pouring in hot ghee, stirring fast until it froths and leaves the sides.",
+      "Pour into a greased tray, let it set slightly and cut into squares while still warm.",
+      "Served as a rich, porous or fudgy gram-flour sweet; born in a royal palace kitchen in Karnataka."
+    ],
+    "serving": "2 pieces",
+    "deliveryPrice": 90,
+    "homeCost": 20,
+    "funFact": "It is said to have been invented by Kakasura Madappa, a cook in the Mysore Palace kitchens under Krishna Raja Wadiyar IV."
+  },
+  {
+    "dish": "falafel",
+    "clues": [
+      "Chickpeas, onions and garlic.",
+      "Then: fresh parsley, coriander, cumin, a pinch of baking soda, tahini, pita bread and pickles.",
+      "Soak dried chickpeas overnight; never boil them.",
+      "Grind with herbs and spices, shape into small balls and deep-fry until crunchy outside and green inside.",
+      "Drizzle with tahini sauce and add tomato, cucumber and pickled turnips.",
+      "Served wrapped in pita or khubz as a Middle Eastern street snack, often alongside hummus."
+    ],
+    "serving": "1 wrap",
+    "deliveryPrice": 220,
+    "homeCost": 40,
+    "funFact": "In Egypt it is usually made with fava beans instead of chickpeas and is called ta'ameya."
+  },
+  {
+    "dish": "uttapam",
+    "clues": [
+      "Rice, urad dal and onions.",
+      "Then: tomatoes, green chillies, capsicum, grated carrot, coriander, fenugreek seeds and oil.",
+      "Grind soaked rice and dal into a batter and ferment it overnight.",
+      "Pour a thick round of batter on a hot tawa without spreading it thin, then press the toppings into it.",
+      "Drizzle oil around the edges, flip once and cook until golden outside and soft inside.",
+      "Served with coconut chutney and sambar; the thick, topped cousin of the dosa, a South Indian breakfast staple."
+    ],
+    "serving": "1 uttapam with sambar and chutney",
+    "deliveryPrice": 140,
+    "homeCost": 25,
+    "funFact": "It is a popular way to use up dosa batter that has turned extra sour after a day or two, since the toppings balance the tang."
+  },
+  {
+    "dish": "tiramisu",
+    "clues": [
+      "Mascarpone, eggs and sugar.",
+      "Then: ladyfinger biscuits, strong espresso, cocoa powder and sometimes Marsala or coffee liqueur.",
+      "Whisk egg yolks with sugar until pale, then fold in the mascarpone and whipped cream or egg whites.",
+      "Dip the biscuits briefly in cold coffee and layer them with the cream in a dish.",
+      "Chill for several hours, then dust thickly with bitter cocoa powder.",
+      "Served in squares as an Italian no-bake coffee dessert whose name means 'pick me up'."
+    ],
+    "serving": "1 slice",
+    "deliveryPrice": 300,
+    "homeCost": 90,
+    "funFact": "Several Italian regions claim it, but it is most often credited to Le Beccherie restaurant in Treviso in the 1960s or 70s."
+  }
+]

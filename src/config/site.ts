@@ -1,0 +1,73 @@
+// =====================================================================
+//  SITE SETTINGS: the game's identity and rules, all in one place.
+//
+//  To rename the game, change `name` below. That one line updates the
+//  page title, the header, the share text, the app manifest, the
+//  link-preview image and every message that mentions the name.
+//
+//  After editing, run `npm run build` to check everything still works.
+// =====================================================================
+
+export const site = {
+  /** The game's name. Shown everywhere the game refers to itself. */
+  name: "Tadka",
+
+  /** One short line under the name: used in link previews and search results. */
+  tagline: "Guess today's dish from the recipe, then guess what it costs to order.",
+
+  /** The address where the game will live (no slash at the end). Used in share text and link previews. */
+  siteUrl: "https://tadka.example.com",
+
+  /**
+   * Day 1 of the game, as YYYY-MM-DD. Puzzle #1 is played on this date,
+   * puzzle #2 the day after, and so on, by each player's local clock.
+   * Don't change this after launch, or everyone's puzzle number jumps.
+   */
+  launchDate: "2026-12-08",
+
+  /** How many guesses the player gets for the dish (also the number of clue cards). */
+  dishGuesses: 6,
+
+  /** How many tries the player gets for the price. */
+  priceTries: 3,
+
+  /** A price guess within this many percent of the real price counts as "spot on". */
+  spotOnPercent: 10,
+
+  /** A price guess within this many percent counts as "close". */
+  closePercent: 25,
+
+  /** The currency symbol shown before prices. */
+  currency: "₹",
+
+  /**
+   * What the share button copies. Words in {curly braces} are filled in:
+   *   {name}        the game's name
+   *   {number}      today's puzzle number
+   *   {dishEmoji}   the emoji row for the dish round (see shareEmoji)
+   *   {dishScore}   e.g. 3/6, or X/6 if not solved
+   *   {priceEmoji}  one emoji for how close the price guess got
+   *   {priceResult} e.g. "spot on", "close" or "way off" (wording lives in copy.ts)
+   *   {priceTries}  e.g. 2/3
+   *   {url}         the siteUrl above
+   * Use \n for a new line.
+   */
+  shareTemplate:
+    "{name} #{number}\nDish {dishEmoji} {dishScore}\nPrice {priceEmoji} {priceResult} {priceTries}\n{url}",
+
+  /** Emoji used in the share text. */
+  shareEmoji: {
+    /** Repeated once for every guess it took to solve the dish (3 guesses = three of these). */
+    solved: "🔥",
+    /** Shown instead when the dish wasn't solved. */
+    notSolved: "🫠",
+    /** Price guess landed within the spot-on range. */
+    priceSpotOn: "🎯",
+    /** Price guess landed within the close range. */
+    priceClose: "👌",
+    /** Price was never close. */
+    priceOff: "💸",
+  },
+} as const;
+
+export type SiteConfig = typeof site;
