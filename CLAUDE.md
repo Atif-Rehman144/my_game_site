@@ -1,4 +1,4 @@
-# Tadka (working name)
+# Broyani
 
 A daily food-guessing web game. Static site: Vite, React, TypeScript, Tailwind.
 The owner is not a developer and edits content and settings by hand.

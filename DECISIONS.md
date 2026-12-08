@@ -73,3 +73,6 @@ Each entry: what was decided, and why. The game's name is deliberately not writt
 - **Sub-folder:** Pages serves the site at `/my_game_site/`, not at the root. Rather than a second setting, the build reads the folder from `siteUrl` in `site.ts`, so the address and the folder can't drift apart. Moving to a custom domain means changing that one line. The dev server stays at `/`, so the `?day=N` tests are unchanged, while `vite preview` uses the folder so the production test checks exactly what Pages serves.
 - **Manifest paths are relative** (`icon-192.png`, `start_url: "./"`), so they work in any folder.
 - **Node 22 on GitHub's servers**, the oldest version the README supports, so the published build proves that minimum works.
+
+## Renamed (2026-12-08)
+- The owner picked a new name: a play on "biryani" with an intentional "bro" (see `name` in `site.ts`). A web search found no other game using it, unlike "Foodle", which several Wordle-style games already use. It was a one-line change in `site.ts`; the logo (a tempering ladle) and the wording were left as they were.

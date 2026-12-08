@@ -10,7 +10,7 @@
 
 export const site = {
   /** The game's name. Shown everywhere the game refers to itself. */
-  name: "Tadka",
+  name: "Broyani",
 
   /** One short line under the name: used in link previews and search results. */
   tagline: "Guess today's dish from the recipe, then guess what it costs to order.",
