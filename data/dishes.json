@@ -1800,9 +1800,9 @@
     "diet": "veg"
   },
   {
-    "id": "spaghetti-carbonara",
-    "name": "Spaghetti Carbonara",
-    "aliases": ["Carbonara"],
+    "id": "chicken-carbonara",
+    "name": "Chicken Carbonara",
+    "aliases": ["Carbonara", "Spaghetti Carbonara"],
     "course": "main course",
     "region": "Italian",
     "diet": "non-veg"
@@ -1912,9 +1912,9 @@
     "diet": "non-veg"
   },
   {
-    "id": "hot-dog",
-    "name": "Hot Dog",
-    "aliases": ["Hotdog"],
+    "id": "chicken-hot-dog",
+    "name": "Chicken Hot Dog",
+    "aliases": ["Hot Dog", "Hotdog"],
     "course": "snack",
     "region": "American",
     "diet": "non-veg"
@@ -2176,9 +2176,9 @@
     "diet": "non-veg"
   },
   {
-    "id": "gyoza",
-    "name": "Gyoza",
-    "aliases": ["Japanese Dumplings"],
+    "id": "chicken-gyoza",
+    "name": "Chicken Gyoza",
+    "aliases": ["Gyoza", "Japanese Dumplings"],
     "course": "starter",
     "region": "Japanese",
     "diet": "non-veg"
@@ -2216,9 +2216,9 @@
     "diet": "veg"
   },
   {
-    "id": "dim-sum",
-    "name": "Dim Sum",
-    "aliases": ["Dimsum", "Har Gow"],
+    "id": "chicken-dim-sum",
+    "name": "Chicken Dim Sum",
+    "aliases": ["Dim Sum", "Dimsum"],
     "course": "starter",
     "region": "Chinese",
     "diet": "non-veg"
@@ -2240,17 +2240,17 @@
     "diet": "non-veg"
   },
   {
-    "id": "wonton-soup",
-    "name": "Wonton Soup",
-    "aliases": ["Wanton Soup"],
+    "id": "chicken-wonton-soup",
+    "name": "Chicken Wonton Soup",
+    "aliases": ["Wonton Soup", "Wanton Soup"],
     "course": "soup",
     "region": "Chinese",
     "diet": "non-veg"
   },
   {
-    "id": "bao",
-    "name": "Bao",
-    "aliases": ["Bao Buns", "Gua Bao", "Steamed Bao"],
+    "id": "chicken-bao",
+    "name": "Chicken Bao",
+    "aliases": ["Bao", "Bao Buns", "Steamed Bao"],
     "course": "snack",
     "region": "Chinese",
     "diet": "non-veg"
@@ -2400,9 +2400,9 @@
     "diet": "non-veg"
   },
   {
-    "id": "english-breakfast",
-    "name": "English Breakfast",
-    "aliases": ["Full English", "Full English Breakfast"],
+    "id": "chicken-english-breakfast",
+    "name": "Chicken English Breakfast",
+    "aliases": ["English Breakfast", "Full English", "Full English Breakfast"],
     "course": "breakfast",
     "region": "British",
     "diet": "non-veg"
