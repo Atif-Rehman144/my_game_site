@@ -29,7 +29,7 @@ Each entry: what was decided, and why. The game's name is deliberately not writt
 - **Content is checked before every build.** `npm run build` runs the plain-language content check first, then the type-check, then Vite. A broken JSON file gets a friendly message with a line number instead of a compiler error. The Vite plugin runs the same check again, and also shows problems on screen during `npm run dev`.
 - **Extra config file: `src/config/categories.ts`** holds the allowed course, region and diet values, so typos like "Narth Indian" are caught and the error says where to add a genuinely new region.
 - **Imports in files that the build configuration loads use explicit `.ts` extensions**, to keep Vite 8 from printing a warning on every run.
-- **Vitest runs in the "forks" pool.** The default "threads" pool crashed intermittently on this Windows ARM machine with Node 26.
+- **`npm test` runs Vitest through `scripts/run-unit-tests.mjs`.** On Windows, starting Vitest from a folder spelled with a lowercase drive letter (`d:\my_game`, which is how VS Code opens this project) makes it load its own runner twice, and every test file crashes with "Cannot read properties of undefined (reading 'config')". The launcher restarts Vitest from the correctly cased path. This was confirmed by running the same command from `d:\` (crash every time) and `D:\` (passes), and, with the launcher, from both (passes). Vitest also uses the "forks" pool and its own `vitest.config.ts` and cache folder, separate from the dev server.
 
 ### Naming
 - The name lives only in `site.ts`. Storage keys use a neutral `dailydish:` prefix, so a rename doesn't wipe players' stats and streaks. `package.json` is named `daily-dish-game` for the same reason.
