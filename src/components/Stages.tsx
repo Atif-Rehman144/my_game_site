@@ -267,6 +267,10 @@ export const Result = forwardRef<
   // Without the price round this is the only screen after the dish, so it
   // also says whether you got it and shows the full recipe.
   const title = !site.priceRound ? (p.dishWon ? copy.dishDone.wonTitle : copy.dishDone.lostTitle) : copy.result.title;
+  const dishText = p.dishWon
+    ? fill(copy.result.dishSolved, { n: p.dishUsed, total: site.dishGuesses })
+    : copy.result.dishNotSolved;
+  const pips = <GuessPips total={site.dishGuesses} used={p.dishWon ? p.dishUsed : site.dishGuesses} small />;
   return (
     <div className="pt-2">
       <section className="animate-rise text-center">
@@ -274,7 +278,16 @@ export const Result = forwardRef<
         <h2 ref={ref} tabIndex={-1} className="mt-1 font-heading text-[2.4rem] leading-[1.1] focus:outline-none">
           {p.answer.name}
         </h2>
-        {!site.priceRound && <DishFacts dish={p.answer} />}
+        {!site.priceRound && (
+          <>
+            {/* The score sits with the outcome; a one-row score table looked unfinished. */}
+            <p className="mt-2 flex items-center justify-center gap-2 text-[0.95rem]">
+              {pips}
+              <span>{dishText}</span>
+            </p>
+            <DishFacts dish={p.answer} />
+          </>
+        )}
       </section>
 
       <article className="index-card mt-5 overflow-hidden">
@@ -282,17 +295,15 @@ export const Result = forwardRef<
         <p className="index-card-lines px-4 pb-3 pt-1 font-heading text-[1.08rem]">{p.puzzle.funFact}</p>
       </article>
 
-      <dl className="mt-5 divide-y divide-dashed divide-line rounded-[10px] border border-line px-4">
-        <div className="flex items-center justify-between gap-3 py-3">
-          <dt className="font-bold">{copy.result.dishRow}</dt>
-          <dd className="flex flex-col items-end gap-0.5 text-right">
-            <span className="text-[0.95rem]">
-              {p.dishWon ? fill(copy.result.dishSolved, { n: p.dishUsed, total: site.dishGuesses }) : copy.result.dishNotSolved}
-            </span>
-            <GuessPips total={site.dishGuesses} used={p.dishWon ? p.dishUsed : site.dishGuesses} small />
-          </dd>
-        </div>
-        {site.priceRound && (
+      {site.priceRound && (
+        <dl className="mt-5 divide-y divide-dashed divide-line rounded-[10px] border border-line px-4">
+          <div className="flex items-center justify-between gap-3 py-3">
+            <dt className="font-bold">{copy.result.dishRow}</dt>
+            <dd className="flex flex-col items-end gap-0.5 text-right">
+              <span className="text-[0.95rem]">{dishText}</span>
+              {pips}
+            </dd>
+          </div>
           <div className="flex items-center justify-between gap-3 py-3">
             <dt className="font-bold">{copy.result.priceRow}</dt>
             <dd className="flex items-center gap-2 text-[0.95rem]">
@@ -300,10 +311,10 @@ export const Result = forwardRef<
               {priceText}
             </dd>
           </div>
-        )}
-      </dl>
+        </dl>
+      )}
 
-      <dl className="mt-4 grid grid-cols-2 gap-3">
+      <dl className={(site.priceRound ? "mt-4" : "mt-5") + " grid grid-cols-2 gap-3"}>
         <Stat label={fill(copy.result.streak, { best: p.bestStreak })}>{p.streak}</Stat>
         <Stat label={ready ? copy.result.newReady : copy.result.nextIn}>
           {ready ? (
