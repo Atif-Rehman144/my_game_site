@@ -1,0 +1,241 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* All colours below come from src/config/theme.ts via CSS variables (--c-*). */
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+  body {
+    @apply bg-paper font-body text-ink antialiased;
+    -webkit-tap-highlight-color: transparent;
+    /* A faint paper grain made from theme colours. */
+    background-image: radial-gradient(rgb(var(--c-ink) / 0.035) 1px, transparent 1px);
+    background-size: 5px 5px;
+    overscroll-behavior: none;
+  }
+  :focus-visible {
+    outline: 3px solid rgb(var(--c-turmeric));
+    outline-offset: 2px;
+    border-radius: 6px;
+  }
+  button {
+    -webkit-user-select: none;
+    user-select: none;
+  }
+}
+
+@layer components {
+  /* The app sits on the *visible* part of the screen, so the input and the
+     latest clue stay above the on-screen keyboard. --vvh/--vvtop are set by
+     useVisualViewport. */
+  .app-frame {
+    position: fixed;
+    left: 0;
+    right: 0;
+    top: var(--vvtop, 0px);
+    height: var(--vvh, 100dvh);
+  }
+
+  /* ---------------- index cards ---------------- */
+  .index-card {
+    --rule: 1.75rem;
+    @apply relative rounded-[10px] bg-card shadow-card;
+  }
+  .index-card-lines {
+    background-image: linear-gradient(
+      to bottom,
+      transparent 0,
+      transparent calc(var(--rule) - 1px),
+      rgb(var(--c-card-rule)) calc(var(--rule) - 1px),
+      rgb(var(--c-card-rule)) var(--rule)
+    );
+    background-size: 100% var(--rule);
+    background-position: 0 0.45rem;
+    line-height: var(--rule);
+  }
+  .index-card-head {
+    border-bottom: 2px solid rgb(var(--c-card-margin));
+  }
+  .card-back {
+    @apply rounded-[10px] bg-cardBack;
+    background-image: repeating-linear-gradient(
+      -45deg,
+      rgb(var(--c-ink) / 0.06) 0 2px,
+      transparent 2px 9px
+    );
+    box-shadow: inset 0 0 0 1.5px rgb(var(--c-ink) / 0.12);
+  }
+
+  /* Card turning over when it's revealed. */
+  .flip {
+    perspective: 1100px;
+  }
+  .flip-inner {
+    position: relative;
+    transform-style: preserve-3d;
+    animation: card-turn 640ms cubic-bezier(0.3, 0.7, 0.2, 1) both;
+  }
+  .flip-face,
+  .flip-back {
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+  }
+  .flip-back {
+    position: absolute;
+    inset: 0;
+    transform: rotateY(180deg);
+  }
+
+  /* The bill: a receipt with a torn bottom edge. */
+  .receipt {
+    @apply relative bg-card shadow-card;
+    border-radius: 10px 10px 0 0;
+  }
+  .receipt::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -10px;
+    height: 10px;
+    background: radial-gradient(circle at 8px 0, rgb(var(--c-card)) 7px, transparent 7.5px) 0 0 / 16px 10px repeat-x;
+  }
+
+  .stamp {
+    @apply inline-flex flex-col items-center justify-center rounded-[14px] border-[3px] border-chilli px-4 py-1 font-heading text-chilli;
+    transform: rotate(-9deg);
+    box-shadow: inset 0 0 0 2px rgb(var(--c-chilli) / 0.25);
+    animation: stamp-in 520ms 350ms cubic-bezier(0.2, 0.9, 0.3, 1.2) both;
+  }
+
+  /* Bottom sheets (How to play, Stats) built on <dialog>. */
+  .sheet {
+    @apply m-0 h-full max-h-none w-full max-w-none bg-transparent p-0 text-ink;
+    position: fixed;
+    inset: 0;
+  }
+  .sheet::backdrop {
+    background: rgb(var(--c-ink) / 0.45);
+    animation: fade-in 200ms ease-out both;
+  }
+  .sheet[open] .sheet-panel {
+    animation: sheet-up 280ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+  }
+  @media (min-width: 640px) {
+    .sheet[open] .sheet-panel {
+      animation-name: pop-in;
+    }
+  }
+}
+
+@keyframes card-turn {
+  from {
+    transform: rotateY(180deg);
+  }
+  to {
+    transform: rotateY(0deg);
+  }
+}
+@keyframes stamp-in {
+  0% {
+    opacity: 0;
+    transform: rotate(-18deg) scale(2.2);
+  }
+  70% {
+    opacity: 1;
+    transform: rotate(-8deg) scale(0.94);
+  }
+  100% {
+    opacity: 1;
+    transform: rotate(-9deg) scale(1);
+  }
+}
+@keyframes sheet-up {
+  from {
+    transform: translateY(40px);
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+@keyframes pop-in {
+  from {
+    transform: scale(0.96);
+    opacity: 0;
+  }
+  to {
+    transform: none;
+    opacity: 1;
+  }
+}
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+}
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}
+@keyframes shake {
+  20%,
+  60% {
+    transform: translateX(-4px);
+  }
+  40%,
+  80% {
+    transform: translateX(4px);
+  }
+}
+@keyframes burn {
+  0% {
+    transform: scale(1);
+  }
+  40% {
+    transform: scale(1.35) rotate(-12deg);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+@keyframes grow-x {
+  from {
+    transform: scaleX(0);
+  }
+}
+
+.animate-rise {
+  animation: rise-in 300ms ease-out both;
+}
+.animate-shake {
+  animation: shake 360ms ease-in-out;
+}
+.animate-burn {
+  animation: burn 450ms ease-out;
+}
+.animate-grow-x {
+  transform-origin: left center;
+  animation: grow-x 700ms 150ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+/* Respect "reduce motion": no flips, stamps or slides, just instant changes. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 1ms !important;
+    animation-delay: 0ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 1ms !important;
+    scroll-behavior: auto !important;
+  }
+}

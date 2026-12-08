@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build",
+    "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "check-content": "tsx scripts/check-content.ts",
     "content-review": "tsx scripts/content-review.ts",

@@ -10,8 +10,9 @@ import { resolve } from "node:path";
 import type { Plugin, ViteDevServer } from "vite";
 import satori from "satori";
 import { Resvg } from "@resvg/resvg-js";
+import { copy, fill } from "../src/config/copy.ts";
 import { site } from "../src/config/site.ts";
-import { colors, fonts } from "../src/config/theme.ts";
+import { colors } from "../src/config/theme.ts";
 import { STORAGE_KEYS } from "../src/lib/storageKeys.ts";
 import { parseJsonFile, validateContent } from "../src/lib/validate.ts";
 
@@ -106,8 +107,8 @@ export async function ogImagePng(): Promise<Buffer> {
       h("div", { position: "absolute", left: 50, top: 0, bottom: 0, width: 3, background: c("cardMargin") }),
       h(
         "div",
-        { display: "flex", fontSize: 24, letterSpacing: 4, color: c("chilli"), fontWeight: 700, textTransform: "uppercase" },
-        "Daily dish puzzle",
+        { display: "flex", fontSize: 30, color: c("chilli"), fontWeight: 700 },
+        copy.meta.previewLabel,
       ),
       h(
         "div",
@@ -188,14 +189,13 @@ const escapeHtml = (s: string) =>
 export function htmlValues(): Record<string, string> {
   return {
     name: escapeHtml(site.name),
-    title: escapeHtml(`${site.name}: the daily dish puzzle`),
+    title: escapeHtml(fill(copy.meta.pageTitle, { name: site.name })),
     description: escapeHtml(site.tagline),
     siteUrl: escapeHtml(site.siteUrl),
     ogImage: escapeHtml(`${site.siteUrl}/og-image.png`),
     themeLight: colors.paper.light,
     themeDark: colors.paper.dark,
     themeKey: STORAGE_KEYS.theme,
-    fontBody: escapeHtml(fonts.body.map((f) => (f.includes(" ") ? `'${f}'` : f)).join(", ")),
   };
 }
 

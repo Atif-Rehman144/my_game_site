@@ -7,6 +7,12 @@
 // =====================================================================
 
 export const copy = {
+  /** The browser tab title and link-preview text. */
+  meta: {
+    pageTitle: "{name}: the daily dish puzzle",
+    previewLabel: "A daily dish puzzle",
+  },
+
   header: {
     help: "How to play",
     stats: "Your stats",
@@ -44,11 +50,10 @@ export const copy = {
     steps: ["The base", "Into the pot", "First step", "The technique", "To finish", "On the plate"],
     cardLabel: "Clue {n} of {total}: {step}",
     hiddenLabel: "Clue {n}, still face down",
-    remaining: "{n} more cards in the pile",
-    remainingOne: "1 more card in the pile",
   },
 
   dishRound: {
+    intro: "Guess today's dish from its recipe.",
     inputLabel: "Your guess",
     placeholder: "Which dish is cooking?",
     noMatches: "No dish called “{query}” on our list. Try another spelling.",
@@ -87,6 +92,7 @@ export const copy = {
     lostTitle: "Today's dish was",
     lostLine: "Better luck tomorrow. You can still play the price round.",
     next: "Now guess the price",
+    recipe: "The full recipe",
   },
 
   priceRound: {
@@ -128,8 +134,7 @@ export const copy = {
     priceSpot: "Spot on, in {n} of {total}",
     priceClose: "Close",
     priceFar: "Way off",
-    streak: "Day streak",
-    bestStreak: "Best",
+    streak: "Day streak (best {best})",
     nextIn: "Next dish in",
     newReady: "A new dish is ready.",
     playNew: "Play it now",
@@ -137,6 +142,7 @@ export const copy = {
     copied: "Copied. Paste it anywhere to share.",
     copyFailed: "Couldn't copy automatically. Select the text below and copy it.",
     stats: "See all stats",
+    shareTextLabel: "Your result, ready to copy",
   },
 
   /** Words used inside the share text (see shareTemplate in site.ts). */
@@ -156,6 +162,9 @@ export const copy = {
     notSolved: "X",
     empty: "Finish today's dish to start your stats.",
   },
+
+  /** Only shown while previewing with ?day=N on your own computer; players never see it. */
+  devPreview: "Preview of puzzle {n}. Only visible on your computer.",
 
   /** Shown if something goes badly wrong while loading. */
   error: "Something went wrong loading today's dish. Refresh the page to try again.",
