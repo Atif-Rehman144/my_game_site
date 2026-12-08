@@ -112,7 +112,15 @@ export async function ogImagePng(): Promise<Buffer> {
       ),
       h(
         "div",
-        { display: "flex", fontFamily: "Heading", fontSize: 150, lineHeight: 1.05, color: c("ink"), marginTop: 14 },
+        {
+          display: "flex",
+          fontFamily: "Heading",
+          // Shrink long names so they fit on one line.
+          fontSize: Math.min(150, Math.floor(1500 / Math.max(site.name.length, 1))),
+          lineHeight: 1.05,
+          color: c("ink"),
+          marginTop: 14,
+        },
         site.name,
       ),
       h(

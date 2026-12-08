@@ -41,6 +41,11 @@
     height: var(--vvh, 100dvh);
   }
 
+  /* While typing on a short screen (keyboard open), drop the skip link to save room. */
+  .short-view .dock:focus-within .hide-when-typing {
+    display: none;
+  }
+
   /* ---------------- index cards ---------------- */
   .index-card {
     --rule: 1.75rem;

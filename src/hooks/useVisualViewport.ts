@@ -13,6 +13,8 @@ export function useVisualViewport(onResize?: () => void) {
     const update = () => {
       root.style.setProperty("--vvh", `${vv.height}px`);
       root.style.setProperty("--vvtop", `${vv.offsetTop}px`);
+      // Short visible area (usually: keyboard open): the page tightens up.
+      root.classList.toggle("short-view", vv.height < 560);
       onResize?.();
     };
     update();

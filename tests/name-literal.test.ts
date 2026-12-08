@@ -12,8 +12,9 @@ const SKIP_DIRS = new Set(["node_modules", "dist", ".git", "test-results", "play
 // Files where the name is allowed:
 //  - site.ts is where the name lives.
 //  - CLAUDE.md is the owner's own notes for the assistant.
-//  - data/*.json holds dish names, and a real dish may legitimately share a word with the game's name.
-const ALLOWED = new Set(["src/config/site.ts", "CLAUDE.md", "data/dishes.json", "data/puzzles.json"]);
+//  - data/*.json holds dish names, and a real dish may legitimately share a word with the game's name;
+//    CONTENT_REVIEW.md is generated from those files.
+const ALLOWED = new Set(["src/config/site.ts", "CLAUDE.md", "data/dishes.json", "data/puzzles.json", "CONTENT_REVIEW.md"]);
 const TEXT_EXT = /\.(ts|tsx|js|mjs|cjs|json|html|css|md|txt|webmanifest|svg|yml|yaml|toml)$/i;
 
 function listFiles(dir: string): string[] {

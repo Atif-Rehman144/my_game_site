@@ -80,7 +80,7 @@ export const DishInput = forwardRef<DishInputHandle, { excluded: ReadonlySet<str
                 id={listId}
                 role="listbox"
                 aria-label={copy.dishRound.inputLabel}
-                className="max-h-[min(19rem,calc(var(--vvh,100dvh)*0.42))] overflow-y-auto py-1"
+                className="max-h-[min(19rem,calc(var(--vvh,100dvh)*0.3))] overflow-y-auto py-1"
               >
                 {results.map((r, i) => (
                   <li

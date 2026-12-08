@@ -189,7 +189,7 @@ export default function App() {
             </span>
           </div>
           <DishInput ref={dishInputRef} excluded={excluded} onGuess={onGuessDish} />
-          <div className="mt-1 flex justify-center">
+          <div className="hide-when-typing mt-1 flex justify-center">
             <TextButton onClick={() => onGuessDish(null)}>
               {left === 1 ? copy.dishRound.skipLast : copy.dishRound.skip}
             </TextButton>
@@ -271,7 +271,7 @@ export default function App() {
         <main ref={scrollRef} className="flex-1 overflow-y-auto overscroll-contain px-4 pb-6 pt-4">
           {body}
         </main>
-        <div className="relative shrink-0 border-t border-line/80 bg-paperDeep px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3">
+        <div className="dock relative shrink-0 border-t border-line/80 bg-paperDeep px-4 pb-[max(0.75rem,env(safe-area-inset-bottom))] pt-3">
           {toast && (
             <div
               role="status"
