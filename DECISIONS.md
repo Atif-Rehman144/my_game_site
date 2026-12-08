@@ -76,3 +76,12 @@ Each entry: what was decided, and why. The game's name is deliberately not writt
 
 ## Renamed (2026-12-08)
 - The owner picked a new name: a play on "biryani" with an intentional "bro" (see `name` in `site.ts`). A web search found no other game using it, unlike "Foodle", which several Wordle-style games already use. It was a one-line change in `site.ts`; the logo (a tempering ladle) and the wording were left as they were.
+
+## Price round switched off (2026-12-08)
+- The owner asked to drop the price round "for now". Rather than delete it, it's behind one setting, `priceRound` in `site.ts` (now `false`), so it can come back with a one-word change. The price data in `puzzles.json` is kept.
+- **Without it, the game ends on the results screen straight after the dish.** A separate "Got it!" screen followed by a results screen would be two taps with little new on the second, so the results screen took over what the reveal screen had: "Got it!" / "Today's dish was", the dish's facts and the full recipe (below the stats, so the share button and fun fact stay first).
+- **Share text** is now dish-only (`shareTemplate`); the old three-line version lives on as `shareTemplateWithPrice`, used automatically while the round is on.
+- **How-to sheet:** the third step is "Share your score" with the round off, "Guess the price" with it on.
+- **Content check:** `serving`, `deliveryPrice` and `homeCost` are required only while the round is on, but still checked when filled in.
+- **Tests:** the browser tests play the game as configured (no price round) and check no price screen appears. The price round's rules stay covered by unit tests, which run with the round on.
+- The test that required exactly 60 puzzles now requires at least 30, so adding or retiring puzzles doesn't break it.

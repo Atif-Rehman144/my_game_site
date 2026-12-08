@@ -102,7 +102,7 @@ Some text has words in `{curly braces}`, like `"{n} guesses left"`. The game fil
 in, so keep them as they are.
 
 The share text and its emoji are in `src/config/site.ts` (`shareTemplate` and
-`shareEmoji`).
+`shareEmoji`). `shareTemplateWithPrice` is used instead while the price round is on.
 
 ## Add a dish to the guess list
 
@@ -167,8 +167,25 @@ entry's `}`:
 plurals and longer forms (for "Kathi Roll", "rolled" is caught too). The dish must
 already be in `dishes.json`, and each dish can only be used in one puzzle.
 
-`serving` tells players what "one serving" means for the price round. `funFact` appears
-on the results screen and can mention the dish name.
+`funFact` appears on the results screen and can mention the dish name.
+
+`serving`, `deliveryPrice` and `homeCost` are for the price round, which is switched off
+right now (see below). While it's off you can leave those three lines out of new puzzles.
+Filling them in anyway means the puzzle is ready if you switch the round back on.
+
+## Turn the price round on or off
+
+After the dish, the game can ask players to guess what one serving costs on a delivery
+app, then show how much cooking at home saves. It's off at the moment. In
+`src/config/site.ts`, change:
+
+```ts
+  priceRound: false,
+```
+
+to `true` to switch it on, or back to `false` to switch it off. With it on, every puzzle
+needs `serving`, `deliveryPrice` and `homeCost` (the check will list any that are
+missing), and the how-to-play sheet's third step becomes "Guess the price".
 
 ## Change a price
 
@@ -221,6 +238,7 @@ These are in `src/config/site.ts`:
 | Setting | What it means |
 |---|---|
 | `dishGuesses` | Guesses for the dish. Also the number of clue cards, so every puzzle needs exactly this many clues (the check enforces it). If you change it, change the card labels in `copy.ts` (`clues.steps`) to match. |
+| `priceRound` | `true` to play the price round after the dish, `false` to end with the dish. |
 | `priceTries` | Tries for the price. |
 | `spotOnPercent` | How close (in %) a price guess must be to count as "spot on". |
 | `closePercent` | How close (in %) counts as "close". |

@@ -4,7 +4,7 @@ import { site } from "../src/config/site";
 import { readFileSync } from "node:fs";
 
 type Dish = { id: string; name: string; aliases: string[] };
-type Puzzle = { dish: string; deliveryPrice: number; homeCost: number; funFact: string };
+type Puzzle = { dish: string; funFact: string };
 const dishes: Dish[] = JSON.parse(readFileSync(new URL("../data/dishes.json", import.meta.url), "utf8"));
 const puzzles: Puzzle[] = JSON.parse(readFileSync(new URL("../data/puzzles.json", import.meta.url), "utf8"));
 
@@ -48,11 +48,6 @@ async function guess(page: Page, typed: string, pick: string) {
   await page.getByRole("button", { name: copy.dishRound.guess, exact: true }).click();
 }
 
-async function guessPrice(page: Page, value: number) {
-  await page.getByRole("textbox", { name: copy.priceRound.inputLabel }).fill(String(value));
-  await page.getByRole("button", { name: copy.priceRound.guess, exact: true }).click();
-}
-
 /** Clipboard text, with Windows CRLF line breaks turned back into plain ones. */
 const readClipboard = async (page: Page) =>
   (await page.evaluate(() => navigator.clipboard.readText())).replace(/\r\n/g, "\n");
@@ -60,13 +55,23 @@ const cards = (page: Page) => page.getByRole("article");
 /** Visible text, matched exactly (so the hidden screen-reader announcement doesn't count). */
 const text = (page: Page, s: string, _opts?: unknown) => page.getByText(s, { exact: true });
 
-test("a full win: dish, price, bill, results, share and stats", async ({ page }, info) => {
+// These tests play the game as it's set up in src/config/site.ts. With the
+// price round switched off, the game ends on the results screen right after
+// the dish; the price round's rules are covered by the unit tests.
+const noPriceRound = async (page: Page) => {
+  await expect(page.getByRole("heading", { name: copy.priceRound.title })).toHaveCount(0);
+  await expect(page.getByRole("heading", { name: copy.bill.title })).toHaveCount(0);
+};
+
+test("a full win: dish, results, share and stats", async ({ page }, info) => {
   const problems = watchConsole(page);
   const day = 1;
   const answer = answerFor(day);
   const puzzle = puzzleFor(day);
   await open(page, day);
 
+  await expect(text(page, copy.howTo.finishStep.title)).toBeVisible();
+  await expect(text(page, copy.howTo.priceStep.title)).toHaveCount(0);
   await shot(page, info, "01-how-to-play");
   await dismissHelp(page);
   await expect(cards(page)).toHaveCount(1);
@@ -104,46 +109,33 @@ test("a full win: dish, price, bill, results, share and stats", async ({ page },
   await page.getByRole("option", { name: new RegExp(`^${answer.name}`) }).click();
   await page.getByRole("button", { name: copy.dishRound.guess, exact: true }).click();
 
+  // Straight to the results: outcome, dish, fun fact, score, streak, countdown and the recipe.
   await expect(page.getByRole("heading", { name: answer.name, level: 2 })).toBeVisible();
   await expect(text(page, copy.dishDone.wonTitle)).toBeVisible();
-  await shot(page, info, "05-dish-won");
-
-  await page.getByRole("button", { name: copy.dishDone.next }).click();
-  await expect(page.getByRole("heading", { name: copy.priceRound.title })).toBeVisible();
-  await expect(page.getByRole("textbox", { name: copy.priceRound.inputLabel })).toBeFocused();
-  await guessPrice(page, Math.round(puzzle.deliveryPrice * 0.4));
-  await expect(text(page, copy.priceRound.tooLow)).toBeVisible();
-  await guessPrice(page, Math.round(puzzle.deliveryPrice * 1.2));
-  await expect(text(page, copy.priceRound.closeLower)).toBeVisible();
-  await shot(page, info, "06-price-feedback");
-  await guessPrice(page, puzzle.deliveryPrice);
-
-  await expect(page.getByRole("heading", { name: copy.bill.title })).toBeVisible();
-  const x = Math.round((puzzle.deliveryPrice / puzzle.homeCost) * 10) / 10;
-  await expect(text(page, fill(copy.bill.multiple, { x }))).toBeVisible();
-  await expect(text(page, copy.bill.estimates)).toBeVisible();
-  await shot(page, info, "07-bill");
-
-  await page.getByRole("button", { name: copy.bill.next }).click();
-  await expect(page.getByRole("heading", { name: answer.name })).toBeVisible();
   await expect(text(page, puzzle.funFact)).toBeVisible();
+  await expect(text(page, fill(copy.result.dishSolved, { n: 4, total: 6 }))).toBeVisible();
   await expect(text(page, copy.result.nextIn)).toBeVisible();
-  await shot(page, info, "08-result");
+  await expect(text(page, copy.result.priceRow)).toHaveCount(0);
+  await expect(page.getByRole("heading", { name: copy.dishDone.recipe })).toBeAttached();
+  await noPriceRound(page);
+  // Focus moves to the share button, the one action on this screen.
+  await expect(page.getByRole("button", { name: copy.result.share })).toBeFocused();
+  await shot(page, info, "05-result-won");
+  await page.getByRole("heading", { name: copy.dishDone.recipe }).scrollIntoViewIfNeeded();
+  await shot(page, info, "06-result-recipe");
 
   await page.getByRole("button", { name: copy.result.share }).click();
   await expect(page.getByRole("status").filter({ hasText: copy.result.copied })).toBeVisible();
-  await shot(page, info, "09-result-copied");
+  await shot(page, info, "07-result-copied");
   const shared = await readClipboard(page);
-  expect(shared).toBe(
-    `${site.name} #${day}\nDish ${site.shareEmoji.solved.repeat(4)} 4/6\nPrice ${site.shareEmoji.priceSpotOn} ${copy.shareWords.spot} 3/3\n${site.siteUrl}`,
-  );
+  expect(shared).toBe(`${site.name} #${day}\n${site.shareEmoji.solved.repeat(4)} 4/6\n${site.siteUrl}`);
   expect(shared.toLowerCase()).not.toContain(answer.name.toLowerCase());
 
   await page.getByRole("button", { name: copy.result.stats }).click();
   const stats = page.getByRole("dialog", { name: copy.stats.title });
   await expect(stats).toBeVisible();
   await expect(stats.getByText(copy.stats.played)).toBeVisible();
-  await shot(page, info, "10-stats");
+  await shot(page, info, "08-stats");
   await page.keyboard.press("Escape");
   await expect(stats).toBeHidden();
   // Focus goes back to the button that opened the sheet.
@@ -152,11 +144,10 @@ test("a full win: dish, price, bill, results, share and stats", async ({ page },
   expect(problems).toEqual([]);
 });
 
-test("a loss still plays the price round", async ({ page }, info) => {
+test("a loss goes straight to the results", async ({ page }, info) => {
   const problems = watchConsole(page);
   const day = 2;
   const answer = answerFor(day);
-  const puzzle = puzzleFor(day);
   await open(page, day);
   await dismissHelp(page);
 
@@ -164,35 +155,24 @@ test("a loss still plays the price round", async ({ page }, info) => {
   for (const w of wrong) await guess(page, w.name, w.name);
   for (let i = 0; i < 2; i++) await page.getByRole("button", { name: copy.dishRound.skip }).click();
   await expect(text(page, copy.dishRound.guessesLeftOne)).toBeVisible();
-  await shot(page, info, "11-dish-last-guess");
+  await shot(page, info, "09-dish-last-guess");
   await page.getByRole("button", { name: copy.dishRound.skipLast }).click();
 
   await expect(text(page, copy.dishDone.lostTitle)).toBeVisible();
   await expect(page.getByRole("heading", { name: answer.name, level: 2 })).toBeVisible();
-  await shot(page, info, "12-dish-lost");
-
-  await page.getByRole("button", { name: copy.dishDone.next }).click();
-  await guessPrice(page, puzzle.deliveryPrice * 3);
-  await expect(text(page, copy.priceRound.tooHigh)).toBeVisible();
-  await guessPrice(page, puzzle.deliveryPrice * 3 + 10);
-  await guessPrice(page, puzzle.deliveryPrice * 3 + 20);
-  await expect(page.getByRole("heading", { name: copy.bill.title })).toBeVisible();
-  await shot(page, info, "13-bill-after-miss");
-  await page.getByRole("button", { name: copy.bill.next }).click();
   await expect(text(page, copy.result.dishNotSolved)).toBeVisible();
-  await expect(text(page, copy.result.priceFar)).toBeVisible();
-  await shot(page, info, "14-result-lost");
+  await noPriceRound(page);
+  await shot(page, info, "10-result-lost");
 
   await page.getByRole("button", { name: copy.result.share }).click();
   const shared = await readClipboard(page);
-  expect(shared).toContain(`Dish ${site.shareEmoji.notSolved} X/6`);
+  expect(shared).toContain(`${site.shareEmoji.notSolved} X/6`);
   expect(problems).toEqual([]);
 });
 
 test("a refresh mid-game restores it exactly", async ({ page }, info) => {
   const problems = watchConsole(page);
   const day = 3;
-  const puzzle = puzzleFor(day);
   await open(page, day);
   await dismissHelp(page);
 
@@ -210,15 +190,15 @@ test("a refresh mid-game restores it exactly", async ({ page }, info) => {
   await expect(text(page, w2.name, { exact: true })).toBeVisible();
   await expect(text(page, copy.dishRound.skipped)).toBeVisible();
   await expect(text(page, fill(copy.dishRound.guessesLeft, { n: 3 }))).toBeVisible();
-  await shot(page, info, "15-after-refresh");
+  await shot(page, info, "11-after-refresh");
 
+  // A finished game stays finished after a refresh.
   await guess(page, answerFor(day).name, answerFor(day).name);
-  await page.getByRole("button", { name: copy.dishDone.next }).click();
-  await guessPrice(page, Math.round(puzzle.deliveryPrice * 0.5));
+  await expect(text(page, copy.dishDone.wonTitle)).toBeVisible();
   await page.reload();
-  await expect(page.getByRole("heading", { name: copy.priceRound.title })).toBeVisible();
-  await expect(text(page, fill(copy.priceRound.triesLeft, { n: 2 }))).toBeVisible();
-  await expect(text(page, copy.priceRound.tooLow)).toBeVisible();
+  await expect(page.getByRole("heading", { name: answerFor(day).name, level: 2 })).toBeVisible();
+  await expect(text(page, fill(copy.result.dishSolved, { n: 4, total: 6 }))).toBeVisible();
+  await expect(page.getByRole("button", { name: copy.result.share })).toBeVisible();
   expect(problems).toEqual([]);
 });
 
@@ -228,9 +208,6 @@ test("the next day (via the dev preview) is a fresh puzzle and the streak carrie
     await open(page, day);
     const answer = answerFor(day);
     await guess(page, answer.name, answer.name);
-    await page.getByRole("button", { name: copy.dishDone.next }).click();
-    await guessPrice(page, puzzleFor(day).deliveryPrice);
-    await page.getByRole("button", { name: copy.bill.next }).click();
     await expect(page.getByRole("button", { name: copy.result.share })).toBeVisible();
   };
 
@@ -244,14 +221,14 @@ test("the next day (via the dev preview) is a fresh puzzle and the streak carrie
   await expect(text(page, fill(copy.devPreview, { n: 5 }))).toBeVisible();
   await expect(cards(page)).toHaveCount(1);
   await expect(text(page, fill(copy.dishRound.guessesLeft, { n: 6 }))).toBeVisible();
-  await shot(page, info, "16-next-day");
+  await shot(page, info, "12-next-day");
 
   await play(5);
   await expect(text(page, fill(copy.result.streak, { best: 2 }))).toBeVisible();
   await page.getByRole("button", { name: copy.header.stats }).click();
   const stats = page.getByRole("dialog", { name: copy.stats.title });
   await expect(stats.getByText(copy.stats.played).locator("..")).toContainText("2");
-  await shot(page, info, "17-stats-two-days");
+  await shot(page, info, "13-stats-two-days");
   expect(problems).toEqual([]);
 });
 
@@ -263,7 +240,7 @@ test("theme toggle and keyboard-only play", async ({ page }, info) => {
   const wasDark = await html.evaluate((el) => el.classList.contains("dark"));
   await page.getByRole("button", { name: wasDark ? copy.header.toLight : copy.header.toDark }).click();
   await expect(html).toHaveClass(wasDark ? /^(?!.*dark)/ : /dark/);
-  await shot(page, info, "18-theme-toggled");
+  await shot(page, info, "14-theme-toggled");
   await page.reload();
   await expect(html).toHaveClass(wasDark ? /^(?!.*dark)/ : /dark/);
 
@@ -283,7 +260,7 @@ test("theme toggle and keyboard-only play", async ({ page }, info) => {
   await page.keyboard.press("Enter");
   await expect(page.getByRole("heading", { name: answer.name, level: 2 })).toBeVisible();
   // Focus moves to the next action.
-  await expect(page.getByRole("button", { name: copy.dishDone.next })).toBeFocused();
+  await expect(page.getByRole("button", { name: copy.result.share })).toBeFocused();
   expect(problems).toEqual([]);
 });
 

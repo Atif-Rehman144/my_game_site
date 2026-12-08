@@ -13,7 +13,7 @@ export const site = {
   name: "Broyani",
 
   /** One short line under the name: used in link previews and search results. */
-  tagline: "Guess today's dish from the recipe, then guess what it costs to order.",
+  tagline: "Guess today's dish from its recipe, one clue at a time.",
 
   /**
    * The address where the game lives (no slash at the end). Used in share
@@ -32,6 +32,14 @@ export const site = {
   /** How many guesses the player gets for the dish (also the number of clue cards). */
   dishGuesses: 6,
 
+  /**
+   * The price round: after the dish, players guess what it costs to order.
+   * true = on, false = off (the game ends after the dish). The prices in
+   * data/puzzles.json are kept either way, so it can be switched back on.
+   * The settings below up to `currency` only matter when it's on.
+   */
+  priceRound: false,
+
   /** How many tries the player gets for the price. */
   priceTries: 3,
 
@@ -48,15 +56,20 @@ export const site = {
    * What the share button copies. Words in {curly braces} are filled in:
    *   {name}        the game's name
    *   {number}      today's puzzle number
-   *   {dishEmoji}   the emoji row for the dish round (see shareEmoji)
+   *   {dishEmoji}   the emoji row for the dish (see shareEmoji)
    *   {dishScore}   e.g. 3/6, or X/6 if not solved
-   *   {priceEmoji}  one emoji for how close the price guess got
-   *   {priceResult} e.g. "spot on", "close" or "way off" (wording lives in copy.ts)
-   *   {priceTries}  e.g. 2/3
    *   {url}         the siteUrl above
    * Use \n for a new line.
    */
-  shareTemplate:
+  shareTemplate: "{name} #{number}\n{dishEmoji} {dishScore}\n{url}",
+
+  /**
+   * Used instead of shareTemplate when the price round is on. It can also use:
+   *   {priceEmoji}  one emoji for how close the price guess got
+   *   {priceResult} e.g. "spot on", "close" or "way off" (wording lives in copy.ts)
+   *   {priceTries}  e.g. 2/3
+   */
+  shareTemplateWithPrice:
     "{name} #{number}\nDish {dishEmoji} {dishScore}\nPrice {priceEmoji} {priceResult} {priceTries}\n{url}",
 
   /** Emoji used in the share text. */
@@ -65,7 +78,7 @@ export const site = {
     solved: "🔥",
     /** Shown instead when the dish wasn't solved. */
     notSolved: "🫠",
-    /** Price guess landed within the spot-on range. */
+    /** Price round only: price guess landed within the spot-on range. */
     priceSpotOn: "🎯",
     /** Price guess landed within the close range. */
     priceClose: "👌",

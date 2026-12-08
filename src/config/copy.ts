@@ -32,11 +32,16 @@ export const copy = {
         title: "Guess the dish",
         body: "Pick a dish from the list. Every miss turns over the next card. You get {guesses} guesses.",
       },
-      {
-        title: "Guess the price",
-        body: "Then guess what one serving costs on a delivery app, and see how much cooking at home saves.",
-      },
     ],
+    /** The third step: the first one is shown when the price round is off, the second when it's on. */
+    finishStep: {
+      title: "Share your score",
+      body: "See the full recipe and a fun fact, then share how you did. Your score never gives the dish away.",
+    },
+    priceStep: {
+      title: "Guess the price",
+      body: "Then guess what one serving costs on a delivery app, and see how much cooking at home saves.",
+    },
     footnote: "A new dish every day at midnight. Same dish for everyone.",
     start: "Start cooking",
   },

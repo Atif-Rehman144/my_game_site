@@ -64,9 +64,12 @@ lines.push("| # | Goes live | Dish | Region | One serving | Delivery | Home | Mu
 lines.push("|---|---|---|---|---|---|---|---|");
 puzzles.forEach((p, i) => {
   const d = byId.get(p.dish);
-  lines.push(
-    `| ${i + 1} | ${date(i)} | ${d?.name ?? p.dish} | ${d?.region ?? "?"} | ${p.serving} | ${money(p.deliveryPrice)} | ${money(p.homeCost)} | ${priceMultiple(p.deliveryPrice, p.homeCost)}× |`,
-  );
+  // Prices are optional while the price round is off.
+  const priced = p.deliveryPrice !== undefined && p.homeCost !== undefined;
+  const prices = priced
+    ? `${money(p.deliveryPrice)} | ${money(p.homeCost)} | ${priceMultiple(p.deliveryPrice, p.homeCost)}×`
+    : "not set | not set | –";
+  lines.push(`| ${i + 1} | ${date(i)} | ${d?.name ?? p.dish} | ${d?.region ?? "?"} | ${p.serving ?? "not set"} | ${prices} |`);
 });
 lines.push("");
 const indian = puzzles.filter((p) => /Indian|Indo-Chinese/.test(byId.get(p.dish)?.region ?? "")).length;

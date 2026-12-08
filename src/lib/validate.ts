@@ -270,9 +270,14 @@ export function validateContent(dishesRaw: unknown, puzzlesRaw: unknown): string
       });
     }
 
-    checkText(p, "serving", label, errors);
-    const delivery = checkWholeNumber(p, "deliveryPrice", "the delivery price", label, errors);
-    const home = checkWholeNumber(p, "homeCost", "the cost to cook at home", label, errors);
+    // Prices are required only while the price round is switched on (site.ts),
+    // but are still checked whenever they're filled in.
+    const has = (f: string) => site.priceRound || p[f] !== undefined;
+    if (has("serving")) checkText(p, "serving", label, errors);
+    const delivery = has("deliveryPrice")
+      ? checkWholeNumber(p, "deliveryPrice", "the delivery price", label, errors)
+      : undefined;
+    const home = has("homeCost") ? checkWholeNumber(p, "homeCost", "the cost to cook at home", label, errors) : undefined;
     if (delivery !== undefined && home !== undefined && home > delivery) {
       errors.push(
         `${label}: the home cost (${site.currency}${home}) is higher than the delivery price (${site.currency}${delivery}). Are the two numbers swapped?`,

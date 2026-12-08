@@ -148,9 +148,13 @@ export default function App() {
         puzzleNumber: number,
         dishWon: game.dishStatus === "won",
         dishGuessesUsed: dishUsed,
-        priceBand: bestPriceBand(state.priceGuesses, puzzle.deliveryPrice, rules),
-        priceTriesUsed: state.priceGuesses.length,
-        priceWon: game.priceStatus === "won",
+        price: site.priceRound
+          ? {
+              band: bestPriceBand(state.priceGuesses, puzzle.deliveryPrice, rules),
+              triesUsed: state.priceGuesses.length,
+              won: game.priceStatus === "won",
+            }
+          : undefined,
       },
       site,
     );

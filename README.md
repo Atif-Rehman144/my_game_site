@@ -46,8 +46,9 @@ The first time you run the browser tests, install their browser with
 1. Make sure the dish exists in [data/dishes.json](data/dishes.json). If not, add it with
    an `id`, `name`, `aliases`, `course`, `region` and `diet`.
 2. Add an entry at the **end** of [data/puzzles.json](data/puzzles.json) with the dish
-   `id`, exactly six `clues`, a `serving` description, `deliveryPrice`, `homeCost` and a
-   `funFact`.
+   `id`, exactly six `clues` and a `funFact`. A `serving` description, `deliveryPrice`
+   and `homeCost` are only required while the price round is on (`priceRound` in
+   `site.ts`; it's off for now).
 3. Run `npm run check-content`. It catches clues that give away the dish name, wrong clue
    counts, unknown dishes, prices written as text and similar mistakes, and names the
    entry each problem is in.

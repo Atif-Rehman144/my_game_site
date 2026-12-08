@@ -35,7 +35,8 @@ export function useGame() {
   const [state, setState] = useState<GameState>(() => {
     const s = restoreGame(loadJson(STORAGE_KEYS.game), number, rules);
     // A saved game that's already over but still marked "in progress" moves on.
-    return s.stage === "dish" && dishStatus(s, answer.id, rules) !== "playing" ? { ...s, stage: "dishDone" } : s;
+    if (s.stage !== "dish" || dishStatus(s, answer.id, rules) === "playing") return s;
+    return { ...s, stage: rules.priceRound ? "dishDone" : "result" };
   });
   const [stats, setStats] = useState<Stats>(() => sanitizeStats(loadJson(STORAGE_KEYS.stats), site.dishGuesses));
 
@@ -65,6 +66,6 @@ export function useGame() {
       (value: number) => setState((s) => guessPrice(s, value, puzzle.deliveryPrice, rules)),
       [puzzle.deliveryPrice],
     ),
-    advance: useCallback(() => setState(advance), []),
+    advance: useCallback(() => setState((s) => advance(s, rules)), []),
   };
 }

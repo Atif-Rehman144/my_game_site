@@ -4,7 +4,10 @@
 import type { PriceRules } from "./price";
 import { priceFeedback } from "./price";
 
-/** dish → dishDone (answer revealed) → price → priceDone (bill revealed) → result */
+/**
+ * With the price round: dish → dishDone (answer revealed) → price → priceDone (bill revealed) → result.
+ * Without it: dish → result.
+ */
 export type Stage = "dish" | "dishDone" | "price" | "priceDone" | "result";
 export type RoundStatus = "playing" | "won" | "lost";
 
@@ -19,6 +22,8 @@ export interface GameState {
 
 export interface GameRules extends PriceRules {
   dishGuesses: number;
+  /** Whether the price round is played after the dish. */
+  priceRound: boolean;
   priceTries: number;
 }
 
@@ -46,7 +51,8 @@ export function guessDish(s: GameState, dishId: string | null, answerId: string,
   if (s.stage !== "dish" || dishStatus(s, answerId, rules) !== "playing") return s;
   if (dishId !== null && s.dishGuesses.includes(dishId)) return s;
   const next = { ...s, dishGuesses: [...s.dishGuesses, dishId] };
-  return dishStatus(next, answerId, rules) === "playing" ? next : { ...next, stage: "dishDone" };
+  if (dishStatus(next, answerId, rules) === "playing") return next;
+  return { ...next, stage: rules.priceRound ? "dishDone" : "result" };
 }
 
 export function guessPrice(s: GameState, value: number, actual: number, rules: GameRules): GameState {
@@ -56,8 +62,8 @@ export function guessPrice(s: GameState, value: number, actual: number, rules: G
   return priceStatus(next, actual, rules) === "playing" ? next : { ...next, stage: "priceDone" };
 }
 
-export function advance(s: GameState): GameState {
-  if (s.stage === "dishDone") return { ...s, stage: "price" };
+export function advance(s: GameState, rules: GameRules): GameState {
+  if (s.stage === "dishDone") return { ...s, stage: rules.priceRound ? "price" : "result" };
   if (s.stage === "priceDone") return { ...s, stage: "result" };
   return s;
 }
@@ -78,5 +84,8 @@ export function restoreGame(raw: unknown, puzzleNumber: number, rules: GameRules
   const priceGuesses = r.priceGuesses
     .filter((g): g is number => typeof g === "number" && g > 0)
     .slice(0, rules.priceTries);
-  return { v: 1, puzzleNumber, dishGuesses, priceGuesses, stage: r.stage as Stage };
+  let stage = r.stage as Stage;
+  // A game saved mid-price-round, after the price round was switched off, skips to the results.
+  if (!rules.priceRound && stage !== "dish") stage = "result";
+  return { v: 1, puzzleNumber, dishGuesses, priceGuesses, stage };
 }

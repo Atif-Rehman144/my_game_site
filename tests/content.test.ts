@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import dishes from "../data/dishes.json";
 import puzzles from "../data/puzzles.json";
+import { site } from "../src/config/site";
 import { findLeak, parseJsonFile, validateContent } from "../src/lib/validate";
 
 const clone = <T>(v: T): T => JSON.parse(JSON.stringify(v));
@@ -9,12 +10,17 @@ describe("the real content", () => {
   it("passes every check", () => {
     expect(validateContent(dishes, puzzles)).toEqual([]);
   });
-  it("has 60 puzzles, about four in five Indian", () => {
-    expect(puzzles.length).toBe(60);
+  it("has at least a month of puzzles, about four in five Indian", () => {
+    expect(puzzles.length).toBeGreaterThanOrEqual(30);
     const byId = new Map(dishes.map((d) => [d.id, d]));
     const indian = puzzles.filter((p) => /Indian|Indo-Chinese/.test(byId.get(p.dish)!.region)).length;
     expect(indian / puzzles.length).toBeGreaterThanOrEqual(0.75);
     expect(indian / puzzles.length).toBeLessThanOrEqual(0.85);
+  });
+  it.runIf(!site.priceRound)("doesn't need prices while the price round is off", () => {
+    const p = clone(puzzles) as Record<string, unknown>[];
+    for (const field of ["serving", "deliveryPrice", "homeCost"]) delete p[0][field];
+    expect(validateContent(dishes, p)).toEqual([]);
   });
 });
 

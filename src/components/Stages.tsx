@@ -264,12 +264,18 @@ export const Result = forwardRef<
         ? copy.result.priceClose
         : copy.result.priceFar;
   const ready = ms < 1000;
+  // Without the price round this is the only screen after the dish, so it
+  // also says whether you got it and shows the full recipe.
+  const title = !site.priceRound ? (p.dishWon ? copy.dishDone.wonTitle : copy.dishDone.lostTitle) : copy.result.title;
   return (
     <div className="pt-2">
-      <p className="text-center font-bold text-inkMuted">{copy.result.title}</p>
-      <h2 ref={ref} tabIndex={-1} className="mt-1 text-center font-heading text-[2.4rem] leading-[1.1] focus:outline-none">
-        {p.answer.name}
-      </h2>
+      <section className="animate-rise text-center">
+        <p className="font-bold text-inkMuted">{title}</p>
+        <h2 ref={ref} tabIndex={-1} className="mt-1 font-heading text-[2.4rem] leading-[1.1] focus:outline-none">
+          {p.answer.name}
+        </h2>
+        {!site.priceRound && <DishFacts dish={p.answer} />}
+      </section>
 
       <article className="index-card mt-5 overflow-hidden">
         <h3 className="index-card-head px-4 pb-1.5 pt-2.5 text-[0.85rem] font-bold text-inkMuted">{copy.result.funFact}</h3>
@@ -286,13 +292,15 @@ export const Result = forwardRef<
             <GuessPips total={site.dishGuesses} used={p.dishWon ? p.dishUsed : site.dishGuesses} small />
           </dd>
         </div>
-        <div className="flex items-center justify-between gap-3 py-3">
-          <dt className="font-bold">{copy.result.priceRow}</dt>
-          <dd className="flex items-center gap-2 text-[0.95rem]">
-            <ResultMark band={band} />
-            {priceText}
-          </dd>
-        </div>
+        {site.priceRound && (
+          <div className="flex items-center justify-between gap-3 py-3">
+            <dt className="font-bold">{copy.result.priceRow}</dt>
+            <dd className="flex items-center gap-2 text-[0.95rem]">
+              <ResultMark band={band} />
+              {priceText}
+            </dd>
+          </div>
+        )}
       </dl>
 
       <dl className="mt-4 grid grid-cols-2 gap-3">
@@ -326,6 +334,13 @@ export const Result = forwardRef<
       <div className="mt-3 flex justify-center">
         <TextButton onClick={p.onStats}>{copy.result.stats}</TextButton>
       </div>
+
+      {!site.priceRound && (
+        <>
+          <h3 className="mb-3 mt-8 font-bold">{copy.dishDone.recipe}</h3>
+          <ClueTrail puzzle={p.puzzle} guesses={[]} revealed={site.dishGuesses} answer={p.answer} showHidden={false} />
+        </>
+      )}
     </div>
   );
 });

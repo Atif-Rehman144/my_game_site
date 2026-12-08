@@ -14,6 +14,7 @@ export const searchIndex = buildSearchIndex(dishes);
 
 export const rules: GameRules = {
   dishGuesses: site.dishGuesses,
+  priceRound: site.priceRound,
   priceTries: site.priceTries,
   spotOnPercent: site.spotOnPercent,
   closePercent: site.closePercent,

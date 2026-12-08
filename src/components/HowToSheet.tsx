@@ -1,6 +1,6 @@
 import { copy, fill } from "../config/copy";
 import { site } from "../config/site";
-import { ChilliIcon, StepIcons } from "./Icons";
+import { ChilliIcon, ShareIcon, StepIcons } from "./Icons";
 import { Sheet } from "./Sheet";
 import { PrimaryButton } from "./ui";
 
@@ -10,14 +10,19 @@ export function HowToSheet({ open, onClose }: { open: boolean; onClose: () => vo
   const illustrations = [
     <Card key="c" className="h-6 w-6" />,
     <ChilliIcon key="g" className="h-6 w-6" />,
-    <span key="p" className="font-heading text-[1.35rem] leading-none">
-      {site.currency}
-    </span>,
+    site.priceRound ? (
+      <span key="p" className="font-heading text-[1.35rem] leading-none">
+        {site.currency}
+      </span>
+    ) : (
+      <ShareIcon key="s" className="h-6 w-6" />
+    ),
   ];
+  const steps = [...copy.howTo.steps, site.priceRound ? copy.howTo.priceStep : copy.howTo.finishStep];
   return (
     <Sheet open={open} onClose={onClose} title={copy.howTo.title}>
       <ol className="mt-4 space-y-4">
-        {copy.howTo.steps.map((step, i) => (
+        {steps.map((step, i) => (
           <li key={step.title} className="flex gap-4">
             <div className="relative flex h-12 w-12 shrink-0 items-center justify-center rounded-[10px] bg-card text-ink shadow-card">
               {illustrations[i]}
