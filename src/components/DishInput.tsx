@@ -89,7 +89,8 @@ export const DishInput = forwardRef<DishInputHandle, { excluded: ReadonlySet<str
                     role="option"
                     aria-selected={i === active}
                     className={
-                      "flex min-h-11 cursor-pointer flex-col justify-center px-4 py-1.5 " + (i === active ? "bg-paperDeep" : "")
+                      "flex min-h-11 cursor-pointer flex-col justify-center border-l-4 px-4 py-1.5 " +
+                      (i === active ? "border-turmeric bg-turmeric/15" : "border-transparent")
                     }
                     onMouseDown={(e) => e.preventDefault()}
                     onMouseEnter={() => setActive(i)}

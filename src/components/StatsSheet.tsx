@@ -46,16 +46,23 @@ export function StatsSheet({
             return (
               <li key={i} className="flex items-center gap-2">
                 <span className="w-4 text-right font-bold tabular-nums">{label}</span>
-                <span className="flex-1">
-                  <span
-                    className={
-                      "flex h-6 min-w-[1.75rem] items-center justify-end rounded-[5px] px-2 text-[0.85rem] font-bold tabular-nums " +
-                      (today ? "bg-chilli text-onChilli" : "bg-line text-ink")
-                    }
-                    style={{ width: `${Math.max(8, (count / max) * 100)}%` }}
-                  >
-                    {count}
-                  </span>
+                <span className="flex flex-1 items-center gap-2">
+                  {count > 0 ? (
+                    <span
+                      className={
+                        "flex h-6 min-w-[1.75rem] items-center justify-end rounded-[5px] px-2 text-[0.85rem] font-bold tabular-nums " +
+                        (today ? "bg-chilli text-onChilli" : "bg-inkMuted/30 text-ink")
+                      }
+                      style={{ width: `${(count / max) * 100}%` }}
+                    >
+                      {count}
+                    </span>
+                  ) : (
+                    <>
+                      <span className="h-1.5 w-2 rounded-full bg-line" aria-hidden />
+                      <span className="text-[0.85rem] tabular-nums text-inkMuted">0</span>
+                    </>
+                  )}
                 </span>
               </li>
             );
