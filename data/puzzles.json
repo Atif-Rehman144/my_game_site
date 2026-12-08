@@ -795,21 +795,6 @@
     "funFact": "It is best made with juicy red Delhi carrots, a winter crop, which is why it is mostly a cold-weather treat."
   },
   {
-    "dish": "pork-vindaloo",
-    "clues": [
-      "Fatty meat cubes, vinegar and garlic.",
-      "Then: Kashmiri red chillies, ginger, cumin, peppercorns, cinnamon, cloves, turmeric and a little jaggery.",
-      "Grind soaked dried chillies and spices with plenty of palm vinegar into a sharp red paste.",
-      "Marinate the meat in the paste overnight, then cook it slowly with onions until tender and fiery-sour.",
-      "Let it rest before serving; many Goan cooks say it tastes even better the next day.",
-      "Served with rice or sannas at Goan Catholic feasts; a tangy, fiery curry of Portuguese descent."
-    ],
-    "serving": "1 portion of curry, no bread or rice",
-    "deliveryPrice": 380,
-    "homeCost": 120,
-    "funFact": "Its name comes from the Portuguese dish 'carne de vinha d'alhos', meat marinated in wine and garlic."
-  },
-  {
     "dish": "ramen",
     "clues": [
       "Bones, wheat noodles and soy sauce.",

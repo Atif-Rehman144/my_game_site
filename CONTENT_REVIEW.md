@@ -6,7 +6,7 @@ in a large Indian city such as Bengaluru, Mumbai or Delhi, using everyday market
 and cooking fuel. Please check them against current apps before launch and edit `data/puzzles.json`.
 
 This file is generated from the data files. After editing puzzles, run `npm run content-review` to refresh it.
-Dates assume the launch date in `src/config/site.ts` (2026-12-08); after puzzle 60 the list starts again from puzzle 1.
+Dates assume the launch date in `src/config/site.ts` (2026-12-08); after puzzle 59 the list starts again from puzzle 1.
 
 | # | Goes live | Dish | Region | One serving | Delivery | Home | Multiple |
 |---|---|---|---|---|---|---|---|
@@ -63,15 +63,14 @@ Dates assume the launch date in `src/config/site.ts` (2026-12-08); after puzzle 
 | 51 | 27 Jan 2027 | Chicken Burger | American | 1 burger | ₹200 | ₹60 | 3.3× |
 | 52 | 28 Jan 2027 | Appam | South Indian | 2 appams with vegetable stew | ₹180 | ₹40 | 4.5× |
 | 53 | 29 Jan 2027 | Gajar ka Halwa | North Indian | 1 bowl (about 150 g) | ₹150 | ₹40 | 3.8× |
-| 54 | 30 Jan 2027 | Pork Vindaloo | West Indian | 1 portion of curry, no bread or rice | ₹380 | ₹120 | 3.2× |
-| 55 | 31 Jan 2027 | Ramen | Japanese | 1 bowl | ₹450 | ₹120 | 3.8× |
-| 56 | 1 Feb 2027 | Kheer | North Indian | 1 bowl (about 150 g) | ₹120 | ₹25 | 4.8× |
-| 57 | 2 Feb 2027 | Mysore Pak | South Indian | 2 pieces | ₹90 | ₹20 | 4.5× |
-| 58 | 3 Feb 2027 | Falafel | Middle Eastern | 1 wrap | ₹220 | ₹40 | 5.5× |
-| 59 | 4 Feb 2027 | Uttapam | South Indian | 1 uttapam with sambar and chutney | ₹140 | ₹25 | 5.6× |
-| 60 | 5 Feb 2027 | Tiramisu | Italian | 1 slice | ₹300 | ₹90 | 3.3× |
+| 54 | 30 Jan 2027 | Ramen | Japanese | 1 bowl | ₹450 | ₹120 | 3.8× |
+| 55 | 31 Jan 2027 | Kheer | North Indian | 1 bowl (about 150 g) | ₹120 | ₹25 | 4.8× |
+| 56 | 1 Feb 2027 | Mysore Pak | South Indian | 2 pieces | ₹90 | ₹20 | 4.5× |
+| 57 | 2 Feb 2027 | Falafel | Middle Eastern | 1 wrap | ₹220 | ₹40 | 5.5× |
+| 58 | 3 Feb 2027 | Uttapam | South Indian | 1 uttapam with sambar and chutney | ₹140 | ₹25 | 5.6× |
+| 59 | 4 Feb 2027 | Tiramisu | Italian | 1 slice | ₹300 | ₹90 | 3.3× |
 
-**Mix:** 48 Indian (including Indo-Chinese) and 12 global dishes.
+**Mix:** 47 Indian (including Indo-Chinese) and 12 global dishes.
 
 ## Facts worth a second look
 
@@ -94,9 +93,9 @@ with "is said to" or "often credited". These are the ones least certain:
 - **Puzzle 43 (Rogan Josh):** Fun fact: the Persian meaning of the name is common but disputed. Clues follow the onion-free Kashmiri Pandit style.
 - **Puzzle 44 (Bisi Bele Bath):** Fun fact: the Mysore Palace origin is commonly told but undocumented.
 - **Puzzle 50 (Lassi):** Fun fact: the salted-lassi preference is a general observation.
-- **Puzzle 57 (Mysore Pak):** Fun fact: the Kakasura Madappa story is the traditional account.
-- **Puzzle 59 (Uttapam):** Clue 5 says "flip once"; some cooks cover and cook one side only.
-- **Puzzle 60 (Tiramisu):** Fun fact: the Le Beccherie credit is disputed by other places.
+- **Puzzle 56 (Mysore Pak):** Fun fact: the Kakasura Madappa story is the traditional account.
+- **Puzzle 58 (Uttapam):** Clue 5 says "flip once"; some cooks cover and cook one side only.
+- **Puzzle 59 (Tiramisu):** Fun fact: the Le Beccherie credit is disputed by other places.
 
 ## All clues
 
@@ -683,18 +682,7 @@ with "is said to" or "often credited". These are the ones least certain:
 
 *Fun fact:* It is best made with juicy red Delhi carrots, a winter crop, which is why it is mostly a cold-weather treat.
 
-### 54. Pork Vindaloo
-
-1. Fatty meat cubes, vinegar and garlic.
-2. Then: Kashmiri red chillies, ginger, cumin, peppercorns, cinnamon, cloves, turmeric and a little jaggery.
-3. Grind soaked dried chillies and spices with plenty of palm vinegar into a sharp red paste.
-4. Marinate the meat in the paste overnight, then cook it slowly with onions until tender and fiery-sour.
-5. Let it rest before serving; many Goan cooks say it tastes even better the next day.
-6. Served with rice or sannas at Goan Catholic feasts; a tangy, fiery curry of Portuguese descent.
-
-*Fun fact:* Its name comes from the Portuguese dish 'carne de vinha d'alhos', meat marinated in wine and garlic.
-
-### 55. Ramen
+### 54. Ramen
 
 1. Bones, wheat noodles and soy sauce.
 2. Then: miso or salt seasoning, ginger, garlic, spring onions, nori, sesame oil and eggs.
@@ -705,7 +693,7 @@ with "is said to" or "often credited". These are the ones least certain:
 
 *Fun fact:* Instant ramen was invented by Momofuku Ando in Japan in 1958, and there are now museums dedicated to it.
 
-### 56. Kheer
+### 55. Kheer
 
 1. Rice, milk and sugar.
 2. Then: green cardamom, saffron, almonds, pistachios, raisins and a little ghee.
@@ -716,7 +704,7 @@ with "is said to" or "often credited". These are the ones least certain:
 
 *Fun fact:* Its name is believed to come from the Sanskrit word 'ksheer', meaning milk.
 
-### 57. Mysore Pak
+### 56. Mysore Pak
 
 1. Besan, sugar and ghee.
 2. Then: lots more hot ghee, a little oil, water for the syrup and an optional pinch of cardamom.
@@ -727,7 +715,7 @@ with "is said to" or "often credited". These are the ones least certain:
 
 *Fun fact:* It is said to have been invented by Kakasura Madappa, a cook in the Mysore Palace kitchens under Krishna Raja Wadiyar IV.
 
-### 58. Falafel
+### 57. Falafel
 
 1. Chickpeas, onions and garlic.
 2. Then: fresh parsley, coriander, cumin, a pinch of baking soda, tahini, pita bread and pickles.
@@ -738,7 +726,7 @@ with "is said to" or "often credited". These are the ones least certain:
 
 *Fun fact:* In Egypt it is usually made with fava beans instead of chickpeas and is called ta'ameya.
 
-### 59. Uttapam
+### 58. Uttapam
 
 1. Rice, urad dal and onions.
 2. Then: tomatoes, green chillies, capsicum, grated carrot, coriander, fenugreek seeds and oil.
@@ -749,7 +737,7 @@ with "is said to" or "often credited". These are the ones least certain:
 
 *Fun fact:* It is a popular way to use up dosa batter that has turned extra sour after a day or two, since the toppings balance the tang.
 
-### 60. Tiramisu
+### 59. Tiramisu
 
 1. Mascarpone, eggs and sugar.
 2. Then: ladyfinger biscuits, strong espresso, cocoa powder and sometimes Marsala or coffee liqueur.
